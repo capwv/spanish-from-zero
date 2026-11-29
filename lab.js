@@ -1,5 +1,3 @@
-/* Interactive lab engine: calculators, challenges, scenario cards, word-order builder, prompt builder.
-   Everything runs in the browser. Content comes from window.LAB_DEF (lab-core.js). */
 (function () {
 'use strict';
 var D = window.LAB_DEF;
@@ -33,10 +31,9 @@ document.addEventListener('click', function (e) {
   if (b) speak(b.getAttribute('data-say'));
 });
 
-var progress = {}; /* toolId -> function returning {done, text} */
+var progress = {};
 var R = {};
 
-/* ---------- calc ---------- */
 R.calc = function (t, host) {
   var h = '<div class="calc-grid">';
   t.fields.forEach(function (f) {
@@ -61,7 +58,6 @@ R.calc = function (t, host) {
   progress[t.id] = function () { var u = !!T(t.id).used; return { done: u, text: u ? 'جربت الحاسبة بأرقامك.' : 'غيّر أي رقم في الحاسبة وشوف النتيجة.' }; };
 };
 
-/* ---------- challenges ---------- */
 R.challenges = function (t, host) {
   var s = T(t.id); s.solved = s.solved || [];
   t.items.forEach(function (it, i) {
@@ -98,7 +94,6 @@ R.challenges = function (t, host) {
   progress[t.id] = function () { var n = s.solved.length; return { done: n === t.items.length, text: 'حليت ' + n + ' من ' + t.items.length + ' تحديات.' }; };
 };
 
-/* ---------- cards (scenario game) ---------- */
 R.cards = function (t, host) {
   var s = T(t.id);
   var idx = 0, score = 0, answered = false;
@@ -137,18 +132,16 @@ R.cards = function (t, host) {
   progress[t.id] = function () { return { done: !!s.finished, text: s.finished ? 'خلصت اللعبة بنتيجة ' + s.score + ' من ' + t.items.length + '.' : 'لسه ما خلصتش اللعبة.' }; };
 };
 
-/* ---------- choice (multiple choice, same engine as cards) ---------- */
 R.choice = function (t, host) {
   R.cards(Object.assign({}, t, { items: t.items.map(function (i) { return { text: i.q, options: i.options, answer: i.answer, why: i.why, ltr: true }; }) }), host);
 };
 
-/* ---------- order (word-order builder) ---------- */
 R.order = function (t, host) {
   var s = T(t.id); s.solved = s.solved || [];
   t.items.forEach(function (it, i) {
     var box = document.createElement('div'); box.className = 'challenge';
     var pool = shuffled(it.words.concat(it.extra || []), t.id + i);
-    /* make sure the shuffled order is not already the answer */
+
     if (pool.join(' ') === it.words.join(' ')) pool.reverse();
     box.innerHTML = '<div class="ch-head"><span class="ch-num">جملة ' + (i + 1) + '</span></div><div class="ch-q">' + esc(it.ar) + '</div>' +
       '<div class="ord-ans" dir="ltr" aria-label="جملتك"></div><div class="ord-pool" dir="ltr"></div>' +
@@ -183,7 +176,6 @@ R.order = function (t, host) {
   progress[t.id] = function () { var n = s.solved.length; return { done: n === t.items.length, text: 'رتبت ' + n + ' من ' + t.items.length + ' جمل.' }; };
 };
 
-/* ---------- builder (structured prompt) ---------- */
 R.builder = function (t, host) {
   var h = '<div class="calc-grid one">';
   t.fields.forEach(function (f) {
@@ -203,7 +195,6 @@ R.builder = function (t, host) {
   progress[t.id] = function () { var u = !!T(t.id).used; return { done: u, text: u ? 'بنيت برومبت كامل العناصر.' : 'املا ' + (t.fields.length - 1) + ' عناصر على الأقل في بناء البرومبت.' }; };
 };
 
-/* ---------- render all ---------- */
 var root = el('lab-root');
 function renderAll() {
   root.innerHTML = '';
@@ -221,7 +212,7 @@ function refreshMissions() {
   var html = '';
   D.tools.forEach(function (t) {
     if (!t.mission) return;
-    var p = progress[t.id](); 
+    var p = progress[t.id]();
     html += '<div class="mission' + (p.done ? ' done' : '') + '"><div class="m-title"><span class="m-check">' + (p.done ? '✓' : '') + '</span> ' + esc(t.mission) + '</div><p>' + esc(p.text) + '</p></div>';
   });
   panel.innerHTML = html;

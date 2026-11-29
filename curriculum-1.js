@@ -1,4 +1,3 @@
-/* Spanish From Zero — curriculum part 1 (A1 core) */
 var CURRICULUM = window.CURRICULUM || [];
 window.CURRICULUM = CURRICULUM;
 CURRICULUM.push(

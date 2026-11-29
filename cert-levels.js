@@ -1,5 +1,3 @@
-/* Per-level completion certificates (A1-C2) for the language academies.
-   Draws in the browser with the same design as the shared cert.js. */
 (function () {
   if (window.__iuaLevelCert) return; window.__iuaLevelCert = 1;
   var slug = 'spanish-from-zero', courseBase = 'Spanish From Zero';
@@ -26,7 +24,7 @@
     '<div class="lvl-row"><button class="lvl-b p" id="lvl-pdf" type="button">تنزيل PDF</button><button class="lvl-b" id="lvl-png" type="button">تنزيل صورة PNG</button>' +
     '<a class="lvl-b" id="lvl-li" target="_blank" rel="noopener">أضفها على LinkedIn</a><a class="lvl-b" id="lvl-sh" target="_blank" rel="noopener">شارك بوست على LinkedIn</a><button class="lvl-b" id="lvl-x" type="button">إغلاق</button></div>' +
     '<p class="lvl-hint">الشهادة بتتعمل جوه المتصفح بتاعك واسمك مش بيتبعت لأي سيرفر.</p></div>';
-  var cur = null; /* current level id */
+  var cur = null;
   function KD() { return 'iua-cert-done-' + slug + '-' + cur.toLowerCase(); }
   function course() { return courseBase + ' - Level ' + cur; }
   var logo = new Image(); logo.crossOrigin = 'anonymous'; logo.onload = function () { if (ov.style.display === 'flex') render(); }; logo.src = LOGO;
@@ -111,7 +109,7 @@
     document.getElementById('lvl-pdf').onclick = function () { if (need()) pdf(); };
     fab.onclick = function () { if (cur) open(cur); };
   }
-  /* floating button: shows the most recent fully-completed level */
+
   function check() {
     var st = window.IUA_LEVELS_STATE; if (!st) return;
     var best = null;

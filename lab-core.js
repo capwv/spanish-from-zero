@@ -1,4 +1,3 @@
-/* Lab content (data). Runs in the browser. */
 (function(){
 var tools=[
  {
