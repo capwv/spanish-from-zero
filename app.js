@@ -211,15 +211,14 @@
       nav.appendChild(head);
       function addItem(l, locked) {
         var sk = SKILL_META[skillOf(l)] || SKILL_META.core;
-        var item = document.createElement('button');
-        item.type = 'button';
+        var item = document.createElement('a');
+        item.href = '#' + l.id;
         item.className = 'nav-item' + (locked ? ' locked' : '');
         item.dataset.id = l.id;
         item.innerHTML = '<span class="check">' + (progress.done[l.id] ? '✓' : '') + '</span>' +
           '<span class="num" title="' + esc(sk.name) + '">' + (locked ? '🔒' : sk.icon) + '</span><span>' + esc(l.nav) + '</span>';
-        item.addEventListener('click', function () {
-          if (locked) { alert('الدرس ده مقفول لحد ما تخلّص القسم اللي قبله 🔒'); return; }
-          openLesson(l.id);
+        item.addEventListener('click', function (event) {
+          if (locked) { event.preventDefault(); alert('الدرس ده مقفول لحد ما تخلّص القسم اللي قبله 🔒'); return; }
           document.getElementById('sidebar').classList.remove('open');
         });
         nav.appendChild(item);
@@ -417,6 +416,7 @@
     CURRICULUM.forEach(function (l, i) { if (l.id === id) { lesson = l; idx = i; } });
     if (!lesson) return;
     if (lessonLocked(lesson)) { alert('الدرس ده مقفول لحد ما تخلّص القسم اللي قبله 🔒'); return; }
+    if (location.hash !== '#' + id) location.hash = '#' + id;
     stopSpeak();
     currentLesson = lesson;
     document.getElementById('lab').hidden = true;
@@ -616,19 +616,35 @@
     refreshProgressUI();
   }
 
-  function enterLevel(lvid) {
+  function enterLevel(lvid, fromHash) {
     var lv = LEVELS.filter(function (x) { return x.id === lvid; })[0];
     if (!lv || !lessonsOfLevel(lvid).length) return;
     currentLevel = lvid;
-    try { history.replaceState(null, '', '#lvl=' + lvid); } catch (e) {}
+    if (!fromHash && location.hash !== '#lvl=' + lvid) location.hash = '#lvl=' + lvid;
     buildNav();
     if (document.getElementById('hero').style.display !== 'none' || true) showHome();
   }
 
-  function exitLevel() {
+  function exitLevel(fromHash) {
     currentLevel = null;
-    try { history.replaceState(null, '', location.pathname); } catch (e) {}
+    if (!fromHash && location.hash) location.hash = '';
     buildNav();
+  }
+
+  function routeFromHash() {
+    var hash = (location.hash || '').slice(1);
+    var level = hash.match(/^lvl=(A1|A2|B1|B2|C1|C2)$/);
+    if (level) {
+      if (currentLevel === level[1]) showHome();
+      else enterLevel(level[1], true);
+      return;
+    }
+    if (hash && CURRICULUM.some(function (l) { return l.id === hash; })) {
+      openLesson(hash);
+      return;
+    }
+    if (currentLevel) exitLevel(true);
+    showHome();
   }
 
   function renderLevelView() {
@@ -716,8 +732,6 @@
   buildNav();
   renderLevels();
   refreshProgressUI();
-  (function () {
-    var m = (location.hash || '').match(/^#lvl=(A1|A2|B1|B2|C1|C2)$/);
-    if (m) enterLevel(m[1]);
-  })();
+  window.addEventListener('hashchange', routeFromHash);
+  routeFromHash();
 })();
