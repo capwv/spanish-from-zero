@@ -61,12 +61,12 @@
   var progress = loadProgress();
 
   var LEVELS = [
-    { id: 'A1', name: 'مبتدئ',      desc: 'الحروف والنطق، التحيات، الأفعال الأساسية، وأول محادثة عن نفسك' },
-    { id: 'A2', name: 'أساسي',      desc: 'الماضي والمستقبل، مواقف يومية، وإيميلات بسيطة' },
-    { id: 'B1', name: 'متوسط',      desc: 'تعبّر عن رأيك، تحكي تجارب، وتفهم نصوص أطول' },
-    { id: 'B2', name: 'فوق المتوسط', desc: 'نقاشات وحجج، إيميلات رسمية، ومقالات بأفكار مركبة' },
-    { id: 'C1', name: 'متقدم',      desc: 'مواضيع مجردة، أسلوب أكاديمي، وعروض تقديمية' },
-    { id: 'C2', name: 'متقدم جداً',     desc: 'تعبيرات اصطلاحية، دقة في المعنى، وتحكم في الأسلوب' }
+    { id: 'A1', label: 'مبتدئ (A1)', name: 'مبتدئ (A1)', desc: 'الحروف والنطق، التحيات، الأفعال الأساسية، وأول محادثة عن نفسك' },
+    { id: 'A2', label: 'أساسي (A2)', name: 'أساسي (A2)', desc: 'الماضي والمستقبل، مواقف يومية، وإيميلات بسيطة' },
+    { id: 'B1', label: 'مستوى ٣ — تدريب متوسط', name: 'مستوى ٣ — تدريب متوسط', desc: 'تعبّر عن رأيك، تحكي تجارب، وتفهم نصوص أطول' },
+    { id: 'B2', label: 'مستوى ٤ — تدريب متقدم', name: 'مستوى ٤ — تدريب متقدم', desc: 'نقاشات وحجج، إيميلات رسمية، ومقالات بأفكار مركبة' },
+    { id: 'C1', label: 'مستوى ٥ — تدريب متقدم', name: 'مستوى ٥ — تدريب متقدم', desc: 'مواضيع مجردة، أسلوب أكاديمي، وعروض تقديمية' },
+    { id: 'C2', label: 'مستوى ٦ — تدريب متقدم', name: 'مستوى ٦ — تدريب متقدم', desc: 'تعبيرات اصطلاحية، دقة في المعنى، وتحكم في الأسلوب' }
   ];
   var SKILL_META = {
     core:      { icon: '📚', name: 'الأساس والجرامر' },
@@ -206,7 +206,7 @@
       if (!ls.length) return;
       var head = document.createElement('div');
       head.className = 'lvl-head';
-      head.innerHTML = '<div class="lvl-head-row"><b>' + lv.id + '</b><span>' + esc(lv.name) + '</span><span class="lvl-pct" id="lvlpct-' + lv.id + '">0%</span></div>' +
+      head.innerHTML = '<div class="lvl-head-row"><b>' + esc(lv.label || lv.id) + '</b><span>' + esc(lv.name) + '</span><span class="lvl-pct" id="lvlpct-' + lv.id + '">0%</span></div>' +
         '<div class="lvl-bar"><i id="lvlbar-' + lv.id + '"></i></div>';
       nav.appendChild(head);
       function addItem(l, locked) {
@@ -260,7 +260,7 @@
         return '<span class="lvl-chip-s">' + SKILL_META[k].icon + ' ' + counts[k] + '</span>';
       }).join('');
       card.innerHTML =
-        '<div class="lvl-card-top"><span class="lvl-card-id">' + lv.id + '</span><span class="lvl-card-name">' + esc(lv.name) + '</span><span class="lvl-card-pct">' + p.pct + '%</span></div>' +
+        '<div class="lvl-card-top"><span class="lvl-card-id">' + esc(lv.label || lv.id) + '</span><span class="lvl-card-name">' + esc(lv.name) + '</span><span class="lvl-card-pct">' + p.pct + '%</span></div>' +
         '<p class="lvl-card-desc">' + esc(lv.desc) + '</p>' +
         '<div class="lvl-card-chips">' + chips + '</div>' +
         '<div class="lvl-card-bar"><i class="lvl-card-fill" style="width:' + p.pct + '%"></i></div>' +
