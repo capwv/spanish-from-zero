@@ -2,6 +2,10 @@
   if (window.__iuaLevelCert) return; window.__iuaLevelCert = 1;
   var slug = 'spanish-from-zero', courseBase = 'Spanish From Zero';
   var site = 'https://capwv.github.io/' + slug + '/';
+  var STAGE={A1:'الأولى',A2:'الثانية',B1:'الثالثة',B2:'الرابعة',C1:'الخامسة',C2:'السادسة'};
+  var STAGE_EN={A1:1,A2:2,B1:3,B2:4,C1:5,C2:6};
+  function stage(){return STAGE[cur]||'';}
+  function stageEn(){return STAGE_EN[cur]||1;}
   var LOGO = 'https://capwv.github.io/SAMS-Hub/assets/logo.webp';
   var KN = 'iua-cert-name';
   function get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
@@ -51,16 +55,16 @@
     c.fillStyle = '#93c5fd'; c.font = '700 19px Cairo,sans-serif'; if ('letterSpacing' in c) c.letterSpacing = '7px'; c.fillText('INFINITY UNIVERSITY ACTIVITY', W / 2 + 3, 240);
     var tg = c.createLinearGradient(520, 0, 1080, 0); tg.addColorStop(0, '#7dd3fc'); tg.addColorStop(.5, '#60a5fa'); tg.addColorStop(1, '#a78bfa');
     c.fillStyle = tg; c.font = '800 84px Cairo,sans-serif'; if ('letterSpacing' in c) c.letterSpacing = '8px'; c.fillText('CERTIFICATE', W / 2 + 4, 345);
-    if ('letterSpacing' in c) c.letterSpacing = '2px'; c.fillStyle = '#cbd5e1'; c.font = '600 25px Cairo,sans-serif'; c.fillText('OF COMPLETION  •  شهادة إتمام الكورس', W / 2, 395);
+    if ('letterSpacing' in c) c.letterSpacing = '2px'; c.fillStyle = '#cbd5e1'; c.font = '600 25px Cairo,sans-serif'; c.fillText('OF COMPLETION  •  شهادة إتمام المرحلة', W / 2, 395);
     if ('letterSpacing' in c) c.letterSpacing = '0px';
     c.fillStyle = '#94a3b8'; c.font = '400 22px Cairo,sans-serif'; c.fillText('This certifies that', W / 2, 465);
     var fs = 80; c.font = '700 ' + fs + 'px Cairo,sans-serif'; while (c.measureText(name).width > 1000 && fs > 34) { fs -= 4; c.font = '700 ' + fs + 'px Cairo,sans-serif'; }
     c.shadowColor = 'rgba(96,165,250,.55)'; c.shadowBlur = 40; c.fillStyle = '#fff'; c.fillText(name, W / 2, 575); c.shadowBlur = 0;
     var lg = c.createLinearGradient(360, 0, 1240, 0); lg.addColorStop(0, 'rgba(96,165,250,0)'); lg.addColorStop(.3, '#60a5fa'); lg.addColorStop(.7, '#a78bfa'); lg.addColorStop(1, 'rgba(167,139,250,0)'); c.fillStyle = lg; c.fillRect(360, 606, 880, 2);
-    c.fillStyle = '#94a3b8'; c.font = '400 24px Cairo,sans-serif'; c.fillText('has successfully completed the whole course', W / 2, 660);
+    c.fillStyle = '#94a3b8'; c.font = '400 24px Cairo,sans-serif'; c.fillText('has successfully completed all lessons and exercises of Stage ' + stageEn(), W / 2, 660);
     var cf = 50; c.font = '700 ' + cf + 'px Cairo,sans-serif'; while (c.measureText(course()).width > 1100 && cf > 30) { cf -= 3; c.font = '700 ' + cf + 'px Cairo,sans-serif'; }
     c.fillStyle = '#7dd3fc'; c.fillText(course(), W / 2, 725);
-    c.fillStyle = '#e2e8f0'; c.font = '400 28px Cairo,sans-serif'; c.direction = 'rtl'; c.fillText('أتمّ بنجاح جميع دروس وتمارين الكورس بنسبة ١٠٠٪', W / 2, 785); c.direction = 'ltr';
+    c.fillStyle = '#e2e8f0'; c.font = '400 28px Cairo,sans-serif'; c.direction = 'rtl'; c.fillText('أتمّ بنجاح جميع دروس وتمارين المرحلة ' + stage() + ' بنسبة ١٠٠٪', W / 2, 785); c.direction = 'ltr';
     try{ var _n=(window.CURRICULUM||[]).length; c.fillStyle = '#9fb0c9'; c.font = '400 22px Cairo,sans-serif'; c.fillText(_n ? ('\u0627\u0644\u062f\u0631\u0648\u0633: ' + _n + ' \u00b7 \u062a\u0645\u0627\u0631\u064a\u0646 \u0645\u062d\u0644\u0648\u0644\u0629 \u00b7 \u0645\u0634\u0631\u0648\u0639 \u062e\u062a\u0627\u0645\u064a') : '', W / 2, 828); }catch(e){}
     c.save(); c.shadowColor = 'rgba(96,165,250,.55)'; c.shadowBlur = 50; c.beginPath(); c.arc(235, 856, 85, 0, 7); c.fillStyle = '#10172a'; c.fill(); c.restore();
     c.strokeStyle = '#60a5fa'; c.lineWidth = 3; c.beginPath(); c.arc(235, 856, 85, 0, 7); c.stroke(); c.strokeStyle = 'rgba(125,211,252,.5)'; c.lineWidth = 1; c.beginPath(); c.arc(235, 856, 74, 0, 7); c.stroke();
@@ -94,7 +98,7 @@
   function accountName() { try { var a = JSON.parse(get('iua-acct') || 'null'), u = a && a.user; return u ? String(u.name || u.username || '').trim() : ''; } catch (e) { return ''; } }
   function open(level) {
     cur = level;
-    document.getElementById('lvl-title').textContent = '🎓 مبروك! خلصت الكورس كامل';
+    document.getElementById('lvl-title').textContent = '🎓 مبروك! خلصت المرحلة الأولى';
     ov.style.display = 'flex'; document.documentElement.style.overflow = 'hidden';
     var i = document.getElementById('lvl-name'); i.value = accountName() || get(KN) || '';
     var go = function () { render(); };
@@ -114,7 +118,7 @@
     var st = window.IUA_LEVELS_STATE; if (!st) return;
     var best = null;
     st.levels.forEach(function (lv) { var p = st.progress(lv); if (p.total > 0 && p.done === p.total) best = lv; });
-    if (best) { cur = best; fab.textContent = '🎓 شهادة إتمام الكورس جاهزة'; fab.style.display = 'flex'; }
+    if (best) { cur = best; fab.textContent = '🎓 شهادة إتمام المرحلة ' + stage() + ' جاهزة'; fab.style.display = 'flex'; }
     else fab.style.display = 'none';
   }
   function mount() {
