@@ -17,7 +17,7 @@
     '.lvl-b.p{background:linear-gradient(135deg,#2563eb,#7c5cff);border-color:#60a5fa;color:#fff}.lvl-hint{color:#9aa7c2;font-size:.85rem;margin:8px 0}');
   document.head.appendChild(css);
   var fab = el('button', { id: 'lvl-fab', type: 'button' }, '🎓 شهادة إتمام الكورس جاهزة');
-  var ov = el('div', { id: 'lvl-ov', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Level certificate' });
+  var ov = el('div', { id: 'lvl-ov', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Course completion certificate' });
   ov.innerHTML = '<div id="lvl-box"><h3 id="lvl-title">🎓 مبروك! خلصت الكورس</h3>' +
     '<label for="lvl-name">اكتب اسمك زي ما تحب يظهر على الشهادة</label><input id="lvl-name" maxlength="40" autocomplete="name" placeholder="Your name / اسمك">' +
     '<canvas id="lvl-cv" width="1600" height="1131"></canvas>' +
@@ -26,11 +26,11 @@
     '<p class="lvl-hint">الشهادة بتتعمل جوه المتصفح بتاعك واسمك مش بيتبعت لأي سيرفر.</p></div>';
   var cur = null;
   function KD() { return 'iua-cert-done-' + slug + '-' + cur.toLowerCase(); }
-  function course() { return courseBase + ' - Level ' + cur; }
+  function course() { return courseBase; }
   var logo = new Image(); logo.crossOrigin = 'anonymous'; logo.onload = function () { if (ov.style.display === 'flex') render(); }; logo.src = LOGO;
   function rnd(seed) { var s = seed; return function () { s = (s * 1664525 + 1013904223) % 4294967296; return s / 4294967296; }; }
   function hash(str) { var h = 2166136261; for (var i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return (h >>> 0); }
-  function certId(name, date) { var s2 = slug + '-' + cur.toLowerCase(); var a = hash(s2 + '|' + name + '|' + date).toString(36).toUpperCase().padStart(7, '0').slice(-7); var b = hash(date + name + s2).toString(36).toUpperCase().padStart(4, '0').slice(-4); var p = slug.replace('-from-zero', '').replace(/[^a-z]/g, '').slice(0, 3).toUpperCase(); return 'IUA-' + p + cur + '-' + a + b; }
+  function certId(name, date) { var s2 = slug + '-' + cur.toLowerCase(); var a = hash(s2 + '|' + name + '|' + date).toString(36).toUpperCase().padStart(7, '0').slice(-7); var b = hash(date + name + s2).toString(36).toUpperCase().padStart(4, '0').slice(-4); var p = slug.replace('-from-zero', '').replace(/[^a-z]/g, '').slice(0, 3).toUpperCase(); return 'IUA-' + p + '-' + a + b; }
   function dateStr() { var d = get(KD()); if (!d) { var n = new Date(), z = function (x) { return (x < 10 ? '0' : '') + x; }; d = n.getFullYear() + '-' + z(n.getMonth() + 1) + '-' + z(n.getDate()); set(KD(), d); } return d; }
   function pretty(d) { var m = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'], p = d.split('-'); return +p[2] + ' ' + m[+p[1] - 1] + ' ' + p[0]; }
   function glow(c, x, y, r, col) { var g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(0, 0, 1600, 1131); }
@@ -94,7 +94,7 @@
   function accountName() { try { var a = JSON.parse(get('iua-acct') || 'null'), u = a && a.user; return u ? String(u.name || u.username || '').trim() : ''; } catch (e) { return ''; } }
   function open(level) {
     cur = level;
-    document.getElementById('lvl-title').textContent = '🎓 مبروك! خلصت الكورس ' + level + ' كامل';
+    document.getElementById('lvl-title').textContent = '🎓 مبروك! خلصت الكورس كامل';
     ov.style.display = 'flex'; document.documentElement.style.overflow = 'hidden';
     var i = document.getElementById('lvl-name'); i.value = accountName() || get(KN) || '';
     var go = function () { render(); };
