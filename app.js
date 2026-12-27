@@ -265,7 +265,7 @@
         '<div class="lvl-card-chips">' + chips + '</div>' +
         '<div class="lvl-card-bar"><i class="lvl-card-fill" style="width:' + p.pct + '%"></i></div>' +
         '<div class="lvl-card-actions"><button type="button" class="lvl-go cta-mini">' + (p.done === 0 ? 'ابدأ المستوى' : 'كمل') + '</button>' +
-        '<button type="button" class="lvl-cert-btn" data-level="' + lv.id + '" hidden>🎓 شهادة المستوى</button></div>';
+        '<button type="button" class="lvl-cert-btn" data-level="' + lv.id + '" hidden>🎓 شهادة إتمام الكورس</button></div>';
       card.querySelector('.lvl-go').addEventListener('click', function () {
         enterLevel(lv.id);
       });
@@ -677,12 +677,12 @@
     if (complete) {
       cert.disabled = false;
       cert.classList.add('ready');
-      cert.textContent = '🎓 شهادة المستوى جاهزة — اضغط هنا';
+      cert.textContent = '🎓 شهادة إتمام الكورس جاهزة — اضغط هنا';
       cert.onclick = function () { if (window.IUA_LEVEL_CERT) window.IUA_LEVEL_CERT.open(lv.id); };
     } else {
       cert.disabled = true;
       cert.classList.remove('ready');
-      cert.textContent = '🔒 شهادة المستوى: خلّص كل الدروس الأول (' + p.done + '/' + p.total + ')';
+      cert.textContent = '🔒 شهادة إتمام الكورس: خلّص كل الدروس الأول (' + p.done + '/' + p.total + ')';
       cert.onclick = null;
     }
     var host = document.getElementById('lv-lessons');

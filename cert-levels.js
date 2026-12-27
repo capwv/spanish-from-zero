@@ -114,7 +114,7 @@
     var st = window.IUA_LEVELS_STATE; if (!st) return;
     var best = null;
     st.levels.forEach(function (lv) { var p = st.progress(lv); if (p.total > 0 && p.done === p.total) best = lv; });
-    if (best) { cur = best; fab.textContent = '🎓 شهادة المستوى ' + best + ' جاهزة'; fab.style.display = 'flex'; }
+    if (best) { cur = best; fab.textContent = '🎓 شهادة إتمام الكورس جاهزة'; fab.style.display = 'flex'; }
     else fab.style.display = 'none';
   }
   function mount() {
