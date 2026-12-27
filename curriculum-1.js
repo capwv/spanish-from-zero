@@ -276,7 +276,7 @@ CURRICULUM.push(
    ["vosotros (إنتوا)", "habláis", "آبلايس"],
    ["ellos/ustedes (هم)", "hablan", "آبلان"]
   ]},
-  { "type": "note", "text": "القاعدة: شيل -AR وحط النهايات: o, as, a, amos, áis, an. جرب على أي فعل -AR منتظم: estudiar → estudio, estudio, estudia... ولا استثناء." },
+  { "type": "note", "text": "القاعدة: شيل -AR وحط النهايات: o, as, a, amos, áis, an. جرب على أي فعل -AR منتظم: estudiar → estudio, estudias, estudia... ولا استثناء." },
   { "type": "h", "text": "١٠ أفعال -AR هتستخدمها كل يوم" },
   { "type": "table", "head": ["الفعل", "المعنى", "مثال"], "rows": [
    ["hablar", "يتكلم", "Hablo español un poco. = بتكلم إسباني شوية"],
