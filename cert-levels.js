@@ -22,7 +22,7 @@
   document.head.appendChild(css);
   var fab = el('button', { id: 'lvl-fab', type: 'button' }, '🎓 شهادة إتمام الكورس جاهزة');
   var ov = el('div', { id: 'lvl-ov', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Course completion certificate' });
-  ov.innerHTML = '<div id="lvl-box"><h3 id="lvl-title">🎓 مبروك! خلصت الكورس</h3>' +
+  ov.innerHTML = '<div id="lvl-box"><h3 id="lvl-title">🎓 مبروك! خلصت المرحلة</h3>' +
     '<label for="lvl-name">اكتب اسمك زي ما تحب يظهر على الشهادة</label><input id="lvl-name" maxlength="40" autocomplete="name" placeholder="Your name / اسمك">' +
     '<canvas id="lvl-cv" width="1600" height="1131"></canvas>' +
     '<div class="lvl-row"><button class="lvl-b p" id="lvl-pdf" type="button">تنزيل PDF</button><button class="lvl-b" id="lvl-png" type="button">تنزيل صورة PNG</button>' +
