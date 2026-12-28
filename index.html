@@ -1225,7 +1225,8 @@ var busy=false;function run(){if(busy)return;busy=true;try{fix(document.body)}ca
 function go(){new MutationObserver(function(ms){if(busy)return;busy=true;try{ms.forEach(function(m){m.addedNodes.forEach(fix)})}catch(e){}busy=false}).observe(document.body,{childList:true,subtree:true});run()}if(document.body)go();else document.addEventListener('DOMContentLoaded',go)})();</script>
 <script>/* the signup nudge yields to the certificate fab */
 (function(){
-  function fabVisible(){var f=document.getElementById('iua-fab');if(!f)return false;var cs=getComputedStyle(f);if(cs.display==='none'||cs.visibility==='hidden'||parseFloat(cs.opacity)===0)return false;var r=f.getBoundingClientRect();return r.width>2&&r.height>2}
+  function vis(e){if(!e)return false;var cs=getComputedStyle(e);if(cs.display==='none'||cs.visibility==='hidden'||parseFloat(cs.opacity)===0)return false;var r=e.getBoundingClientRect();return r.width>2&&r.height>2}
+  function fabVisible(){return vis(document.getElementById('iua-fab'))||vis(document.getElementById('lvl-fab'))}
   function guard(){var t=document.getElementById('iua-tst');if(!t)return;if(t.getAttribute('data-yield')==='1'){if(t.style.display!=='none')t.style.display='none';return}if(fabVisible()){t.setAttribute('data-yield','1');t.style.display='none'}}
   function boot(){guard();var n=0,iv=setInterval(function(){guard();if(++n>=14)clearInterval(iv)},500);new MutationObserver(guard).observe(document.body,{childList:true,subtree:true})}
   if(document.readyState!=='loading')boot();else document.addEventListener('DOMContentLoaded',boot);
