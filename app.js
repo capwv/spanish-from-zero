@@ -288,7 +288,7 @@
         html += '<ul>' + b.items.map(function (i) { return '<li>' + renderInline(i) + '</li>'; }).join('') + '</ul>';
       } else if (b.type === 'table') {
         html += '<div class="tbl"><table class="demo' + (b.ltr ? ' ltr' : '') + '"><tr>' + b.head.map(function (h) { return '<th>' + esc(h) + '</th>'; }).join('') + '</tr>' +
-          b.rows.map(function (r) { return '<tr>' + r.map(function (c) { return '<td>' + esc(c) + '</td>'; }).join('') + '</tr>'; }).join('') +
+          b.rows.map(function (r) { return '<tr>' + r.map(function (c) { return (function(){var s=String(c);return '<td'+(/[\u0600-\u06FF]/.test(s)?'':' dir="auto"')+'>'+esc(s)+'</td>'})(); }).join('') + '</tr>'; }).join('') +
           '</table></div>';
       } else if (b.type === 'dialogue') {
         html += '<div class="dlg">' +
