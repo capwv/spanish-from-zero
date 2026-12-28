@@ -167,6 +167,155 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "c2-perifrasis-avanzada",
+ "level": "C2",
+ "skill": "core",
+ "nav": "أفعال الشروع والانتهاء",
+ "title": "Perífrasis avanzadas: بداية الفعل، استمراره، ونهايته",
+ "subtitle": "echarse a، ponerse a، acabar por، llegar a، venir a — فروق دقيقة في الجانب",
+ "blocks": [
+  { "type": "p", "text": "في C2 الفرق بين «بدأ» و«انطلق في» و«انتهى إلى» هو الفرق بين جملة عادية وجملة بتوصف. الأفعال المركبة دي بتحدد شكل الحدث: مفاجئ، متدرج، متكرر، أو نتيجة نهائية." },
+  { "type": "h", "text": "بداية الفعل" },
+  { "type": "table", "head": ["التركيبة", "الدقة", "مثال"], "rows": [
+   ["empezar a + مصدر", "بداية محايدة", "Empezó a llover."],
+   ["ponerse a + مصدر", "يبدأ نشاط بإرادة", "Se puso a estudiar a las ocho."],
+   ["echarse a + مصدر", "بداية مفاجئة وانفعالية", "Se echó a llorar. = انفجر في البكاء"],
+   ["liarse a + مصدر", "بداية سريعة/عشوائية (دارج)", "Se lió a golpes. = ابتدى يضرب"],
+   ["romper a + مصدر", "بداية قوية لظاهرة", "Rompió a reír. = انفجر ضحكًا"]
+  ]},
+  { "type": "h", "text": "الاستمرار والتكرار" },
+  { "type": "ex", "items": [
+   ["no dejar de + مصدر", "ما بيبطلش — No deja de molestar."],
+   ["seguir + gerundio", "لسه بيكمل — Sigue trabajando aquí."],
+   ["llevar + مدة + gerundio", "بقاله مدة — Lleva dos horas esperando."],
+   ["llevar + مدة + sin + مصدر", "بقاله مدة ما عملش — Lleva un año sin fumar."],
+   ["volver a + مصدر", "يعيد — Volvió a llamar."]
+  ]},
+  { "type": "h", "text": "النهاية والنتيجة" },
+  { "type": "table", "head": ["التركيبة", "المعنى الدقيق", "مثال"], "rows": [
+   ["acabar por + مصدر", "ينتهي به الأمر إلى", "Acabó por aceptar el puesto."],
+   ["acabar + gerundio", "ينتهي وهو في حالة", "Acabó cansado de tanto esperar."],
+   ["llegar a + مصدر", "يصل إلى درجة/يتمكن", "Llegó a ser director."],
+   ["terminar + gerundio", "ينتهي بفعل مستمر", "Terminó cediendo."],
+   ["venir a + مصدر", "يساوي تقريبًا", "Viene a costar cien euros."]
+  ]},
+  { "type": "h", "text": "أمثلة في سياق واحد" },
+  { "type": "ex", "items": [
+   ["Se puso a leer el informe, se echó a reír en la segunda página y acabó por llamarme.", "بدأ يقرأ التقرير، انفجر ضحك في الصفحة التانية، وانتهى بإنه اتصل بيا"],
+   ["Viene a ser lo mismo, pero suena distinto.", "تقريبًا نفس الحاجة، بس النبرة مختلفة"],
+   ["No deja de repetir la misma excusa.", "ما بيبطلش يكرر نفس العذر"],
+   ["Lleva tres años sin pisar un gimnasio.", "بقاله تلات سنين ما دخلش جيم"]
+  ]},
+  { "type": "note", "text": "خد بالك من `venir a` و`llegar a`: الأولى بتحسب تقريب (`viene a costar`)، والتانية بتحكي عن وصول لدرجة (`llegó a ser`). الاتنين مش معناها «جه» و«وصل» الحرفي، وده اللي بيفرق بين مستخدم B2 ومستخدم C2." }
+ ],
+ "quiz": [
+  { "q": "«Se ___ a llorar» — بداية مفاجئة", "options": [{ "text": "puso" }, { "text": "echó" }, { "text": "llegó" }, { "text": "acabó" }], "answer": 1, "explain": "echarse a + مصدر = بداية مفاجئة انفعالية." },
+  { "q": "«___ por aceptar el puesto» — انتهى به الأمر", "options": [{ "text": "Acabó" }, { "text": "Echó" }, { "text": "Vino" }, { "text": "Se puso" }], "answer": 0, "explain": "acabar por + مصدر = ينتهي به الأمر إلى." },
+  { "q": "«Viene a costar cien euros» معناها؟", "options": [{ "text": "جاي يشتري بـ١٠٠" }, { "text": "تكلفتها حوالي ١٠٠ يورو" }, { "text": "تكلفتها بالظبط ١٠٠" }, { "text": "هتغلى ١٠٠" }], "answer": 1, "explain": "venir a + مصدر = حساب تقريبي." },
+  { "q": "«Lleva un año sin fumar» معناها؟", "options": [{ "text": "بقاله سنة بيدخن" }, { "text": "بقاله سنة ما دخنش" }, { "text": "هيبطل السنة الجاية" }, { "text": "بيدخن سنة كل يوم" }], "answer": 1, "explain": "llevar + مدة + sin + مصدر = بقاله مدة ما عملش." },
+  { "q": "«Llegó a ser director» معناها؟", "options": [{ "text": "وصل عند المدير" }, { "text": "وصل لدرجة إنه يبقى مدير" }, { "text": "هيبقى مدير" }, { "text": "كان مدير قبل كده" }], "answer": 1, "explain": "llegar a + مصدر = الوصول لدرجة أو إنجاز." },
+  { "q": "«No deja de molestar» معناها؟", "options": [{ "text": "بطّل يزعج" }, { "text": "ما بيبطلش يزعج" }, { "text": "هيزعج بعدين" }, { "text": "مش بيزعج خالص" }], "answer": 1, "explain": "no dejar de = استمرار، عكس dejar de (يبطّل)." }
+ ],
+ "exercises": [
+  { "task": "اختار التركيبة الأدق لكل موقف: se echó a / se puso a / acabó por / llegó a / viene a.", "hint": "بداية مفاجئة؟ بداية بإرادة؟ نتيجة نهائية؟ وصول لدرجة؟ حساب تقريبي؟", "code": "1) Al oír la noticia, ___ llorar. → se echó a\n2) Después de mucho insistir, ___ aceptar. → acabó por\n3) ___ estudiar a las ocho y no paró hasta la noche. → Se puso a\n4) El proyecto ___ costar unos veinte mil euros. → viene a\n5) Con los años ___ ser una de las mejores cirujanas del país. → llegó a", "why": "كل تركيبة بتضيف معلومة عن شكل الحدث، ودي الدقة اللي بتفرق في C2." },
+  { "task": "أعد كتابة الجمل دي بتركيبة أدق تحفظ نفس المعنى.", "hint": "استخدم no dejar de، llevar... sin، volver a، أو acabar + gerundio.", "code": "1) Repite la misma pregunta una y otra vez.\n→ No deja de repetir la misma pregunta.\n2) Hace dos años que no viaja en avión.\n→ Lleva dos años sin viajar en avión.\n3) Llamó otra vez esta mañana.\n→ Volvió a llamar esta mañana.\n4) Al final se quedó dormido en el sofá.\n→ Acabó durmiéndose en el sofá.", "why": "التركيبات دي بتختصر جمل كاملة وبتدي نبرة أدق من الزمن البسيط." }
+ ]
+},
+{
+ "id": "c2-correlaciones",
+ "level": "C2",
+ "skill": "core",
+ "nav": "التراكيب المترابطة",
+ "title": "التراكيب المترابطة: cuanto más… más، tal… cual، bien… bien",
+ "subtitle": "روابط بتيجي في أزواج وبتخلق إيقاع وحجة",
+ "blocks": [
+  { "type": "p", "text": "في C2 بتستخدم تراكيب بتيجي في أزواج: كل شق بيعتمد على التاني. دي مش روابط عادية، هي هياكل بتخلق إيقاع في الجملة وتوازن بين فكرتين، وبتظهر كتير في المقال التحليلي والخطاب." },
+  { "type": "h", "text": "التناسب: cuanto más… más" },
+  { "type": "table", "head": ["التركيب", "المعنى", "مثال"], "rows": [
+   ["cuanto más… más", "كل ما زاد… زاد", "Cuanto más estudias, más aprendes."],
+   ["cuanto menos… menos", "كل ما قل… قل", "Cuanto menos duermes, menos rindes."],
+   ["cuanto más… menos", "كل ما زاد… قل", "Cuanto más habla, menos dice."],
+   ["mientras más… más (لاتيني)", "نفس المعنى، شائع في أمريكا", "Mientras más lo pienso, más me convenzo."]
+  ]},
+  { "type": "h", "text": "المقابلة والتماثل" },
+  { "type": "ex", "items": [
+   ["tal… cual", "كما… كذلك — Tal padre, cual hijo."],
+   ["tanto… como", "بقدر ما / مثل ما — Tanto tú como yo lo sabíamos."],
+   ["no solo… sino también", "مش بس… كمان — No solo estudia, sino que también trabaja."],
+   ["ni… ni", "لا… ولا — Ni come ni deja comer."],
+   ["bien… bien", "إما… أو — Bien por teléfono, bien por correo."],
+   ["ora… ora", "تارة… وتارة — Ora ríe, ora llora."],
+   ["sea… sea", "سواء… أو — Sea hoy, sea mañana."]
+  ]},
+  { "type": "h", "text": "الشرط المترابط" },
+  { "type": "ex", "items": [
+   ["cuanto más… más + subjuntivo في الشق الأول", "Cuanto más lo pienses, peor será. (الشق الأول subjuntivo، والتاني مستقبل)"],
+   ["si… entonces", "لو… يبقى — Si tú lo dices, entonces será verdad."],
+   ["a más… más (نادرة/أدبية)", "A más dinero, más problemas. = كل ما زاد الفلوس زادت المشاكل"]
+  ]},
+  { "type": "note", "text": "التراكيب دي بتحتاج توازن نحوي: لو بدأت بفعل، اقفل بفعل؛ ولو بدأت باسم، اقفل باسم. «Cuanto más estudias, más aprendes» متوازنة، لكن «Cuanto más estudias, el aprendizaje es mayor» مكسورة إيقاعيًا. وده الفرق بين جملة صحيحة وجملة C2." }
+ ],
+ "quiz": [
+  { "q": "«___ más estudias, más aprendes.»", "options": [{ "text": "Cuanto" }, { "text": "Tanto" }, { "text": "Tal" }, { "text": "Bien" }], "answer": 0, "explain": "cuanto más… más = كل ما زاد… زاد." },
+  { "q": "«Cuanto más habla, ___ dice.»", "options": [{ "text": "más" }, { "text": "menos" }, { "text": "tanto" }, { "text": "tan" }], "answer": 1, "explain": "التناسب العكسي: كل ما زاد كلامه قلّ معناه." },
+  { "q": "«___ padre, cual hijo» — المثل", "options": [{ "text": "Tal" }, { "text": "Tanto" }, { "text": "Cuanto" }, { "text": "Ni" }], "answer": 0, "explain": "tal… cual = كما… كذلك، تركيب مثلي ثابت." },
+  { "q": "«Bien por teléfono, ___ por correo.»", "options": [{ "text": "bien" }, { "text": "ora" }, { "text": "ni" }, { "text": "sea" }], "answer": 0, "explain": "bien… bien = إما… أو، بتكرار bien." },
+  { "q": "«Ni come ___ deja comer.»", "options": [{ "text": "ni" }, { "text": "o" }, { "text": "tampoco" }, { "text": "sino" }], "answer": 0, "explain": "ni… ni = لا… ولا، والثانية بتتكرر." },
+  { "q": "«No solo estudia, ___ que también trabaja.»", "options": [{ "text": "pero" }, { "text": "sino" }, { "text": "ni" }, { "text": "tal" }], "answer": 1, "explain": "no solo… sino (que) también = مش بس… كمان." }
+ ],
+ "exercises": [
+  { "task": "أكمل التراكيب المترابطة دي بالشق الناقص.", "hint": "حافظ على التوازن: فعل مع فعل، واسم مع اسم.", "code": "1) Cuanto más practicas, ___ (mejor) hablas. → mejor\n2) Tal como lo planeamos, ___ salió. → así (tal… así) / cual\n3) No solo llegó tarde, ___ que ni se disculpó. → sino\n4) Ora llueve, ___ hace sol. → ora\n5) Sea hoy ___ mañana, te aviso. → sea", "why": "التراكيب دي بتشتغل بالتوازي؛ كسر التوازن بيكسر الجملة حتى لو كل كلمة صح." },
+  { "task": "اكتب فقرة قصيرة عن المذاكرة فيها cuanto más… más، وni… ni، وno solo… sino también.", "hint": "ابدأ بجملة تناسب، وبعدين نفي مزدوج، واقفل بالإضافة.", "code": "Cuanto más tiempo dedico a repasar, más seguro me siento en el examen. Pero no sirve solo leer: ni memorizar sin entender ni estudiar sin descansar funcionan a largo plazo. No solo repaso la teoría, sino que también resuelvo ejercicios nuevos cada semana.", "why": "التلات تراكيب مع بعض بيدّوا الفقرة إيقاع وحجة، وده أسلوب C2 الحقيقي." }
+ ]
+},
+{
+ "id": "c2-participios",
+ "level": "C2",
+ "skill": "core",
+ "nav": "التراكيب المطلقة بالمفعول",
+ "title": "التراكيب المطلقة: terminada la reunión، visto lo visto",
+ "subtitle": "participio + اسم من غير حرف ربط — أسلوب الصحافة والتقارير",
+ "blocks": [
+  { "type": "p", "text": "في الكتابة الراقية بتلاقي جمل بتبدأ بـ participio + اسم من غير حرف ربط: «Terminada la reunión, nos fuimos». ده اسمه construcción absoluta، وهو بيختصر جملة كاملة (بعد ما خلص الاجتماع) في تلات كلمات." },
+  { "type": "h", "text": "الشكل الأساسي" },
+  { "type": "list", "items": [
+   "participio + فاعل + جملة رئيسية: `Terminada la reunión, salimos.` = بعد ما خلص الاجتماع، خرجنا",
+   "الـ participio بيتطابق مع الاسم اللي بعده: `Aprobadas las cuentas, se levantó la sesión.`",
+   "بيشتغل مع المبني للمجهول الضمني: الفعل اللي اتحول لـ participio فاعله مش مذكور",
+   "التوقيت: لو participio من فعل تام، الحدث الأول بيحصل قبل الرئيسي"
+  ]},
+  { "type": "h", "text": "تعبيرات ثابتة بتيجي كده" },
+  { "type": "table", "head": ["التعبير", "المعنى", "مثال"], "rows": [
+   ["visto lo visto", "بعد اللي شفناه", "Visto lo visto, mejor no opinar."],
+   ["dicho esto / dicho lo cual", "بعد ما قلنا ده", "Dicho esto, pasemos al siguiente punto."],
+   ["una vez + participio", "بعد ما", "Una vez terminado el informe, lo enviamos."],
+   ["en vista de + اسم", "بالنظر إلى", "En vista de los resultados, cambiamos el plan."],
+   ["a la vista de", "على مرأى/في ضوء", "A la vista de los datos, la hipótesis no se sostiene."],
+   ["puesto que + جملة", "بما إن", "Puesto que nadie objetó, seguimos adelante."]
+  ]},
+  { "type": "h", "text": "بدائل بتعمل نفس الشغل" },
+  { "type": "ex", "items": [
+   ["con + اسم + participio", "Con la reunión terminada, salimos. (أسلوب قريب)"],
+   ["gerundio مركب", "Habiendo terminado la reunión, salimos. (أكثر رسمية)"],
+   ["después de + مصدر مركب", "Después de haber terminado la reunión, salimos. (أوضح وأقل رسمية)"],
+   ["al + مصدر", "Al terminar la reunión, salimos. (تزامن، مش تسبّق)"]
+  ]},
+  { "type": "note", "text": "خد بالك من الفرق: `Al terminar la reunión` = وقت ما خلص (تزامن)، و`Terminada la reunión` = بعد ما خلص (تسبّق). والاتنين مش زي `Antes de terminar` (قبل ما يخلص). التلاتة أشكال مختلفة لترتيب زمني مختلف." }
+ ],
+ "quiz": [
+  { "q": "«___ la reunión, salimos.»", "options": [{ "text": "Terminada" }, { "text": "Terminando" }, { "text": "Terminar" }, { "text": "Termina" }], "answer": 0, "explain": "construcción absoluta: participio + اسم + جملة رئيسية." },
+  { "q": "«___ lo visto, mejor no opinar.»", "options": [{ "text": "Visto" }, { "text": "Vi" }, { "text": "Viendo" }, { "text": "Ver" }], "answer": 0, "explain": "تعبير ثابت: visto lo visto = بعد اللي شفناه." },
+  { "q": "«Aprobadas las cuentas, se levantó la sesión» — الـ participio متطابق مع إيه؟", "options": [{ "text": "se" }, { "text": "las cuentas" }, { "text": "la sesión" }, { "text": "مش متطابق" }], "answer": 1, "explain": "الـ participio بيتطابق مع الاسم اللي بعده: cuentas مؤنث جمع → aprobadas." },
+  { "q": "الفرق بين «Al terminar» و«Terminada la reunión»؟", "options": [{ "text": "مفيش فرق" }, { "text": "الأولى تزامن، والتانية تسبّق" }, { "text": "الأولى للماضي والتانية للمستقبل" }, { "text": "التانية غلط" }], "answer": 1, "explain": "al + مصدر = وقت الحدث نفسه؛ participio مطلق = قبل الجملة الرئيسية." },
+  { "q": "«Habiendo terminado la reunión, salimos» أسلوبها إيه؟", "options": [{ "text": "gerundio مركب، أكثر رسمية" }, { "text": "خطأ شائع" }, { "text": "أمر" }, { "text": "سؤال" }], "answer": 0, "explain": "gerundio compuesto (habiendo + participio) بديل رسمي للتركيب المطلق." },
+  { "q": "«Una vez terminado el informe, lo enviamos» معناها؟", "options": [{ "text": "بنرسله قبل ما نخلصه" }, { "text": "بعد ما خلصنا التقرير بعتناه" }, { "text": "هنرسله بعدين" }, { "text": "التقرير لسه ما خلصش" }], "answer": 1, "explain": "una vez + participio = بعد إتمام الحدث." }
+ ],
+ "exercises": [
+  { "task": "حوّل الجمل دي لتركيب مطلق بـ participio.", "hint": "شيل حرف الربط، حوّل الفعل لـ participio، وحط الاسم بعده.", "code": "1) Después de que se aprobara el presupuesto, empezamos las obras.\n→ Aprobado el presupuesto, empezamos las obras.\n2) Una vez que terminamos la presentación, salimos a cenar.\n→ Terminada la presentación, salimos a cenar.\n3) Después de que se firmó el contrato, nos estrechamos la mano.\n→ Firmado el contrato, nos estrechamos la mano.", "why": "التركيب المطلق بيختصر جملة كاملة ويحافظ على التسلسل الزمني." },
+  { "task": "اكتب فقرة تقرير قصيرة (٣ جمل) فيها تركيب مطلق واحد وواحد من visto lo visto / dicho esto.", "hint": "ابدأ بالتركيب المطلق، وبعدين استخدم التعبير الثابت للانتقال.", "code": "Terminada la fase de pruebas, el equipo presentó los resultados al comité. Visto lo visto, la decisión de posponer el lanzamiento parece justificada. Dicho esto, conviene fijar una nueva fecha antes de fin de mes.", "why": "الأسلوب ده هو أسلوب التقارير الرسمية: مضغوط، مرتب، وواضح التسلسل." }
+ ]
+},
+{
  "id": "c2-listen",
  "level": "C2",
  "skill": "listening",
