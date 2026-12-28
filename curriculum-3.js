@@ -125,7 +125,7 @@ CURRICULUM.push(
  "quiz": [
   { "q": "hacer في futuro مع yo:", "options": [{ "text": "haceré" }, { "text": "haré" }, { "text": "hacré" }, { "text": "hice" }], "answer": 1, "explain": "hacer → haré (جذع شاذ har-)." },
   { "q": "Me gustaría vivir en España معناها:", "options": [{ "text": "عشت في إسبانيا" }, { "text": "نفسي أعيش في إسبانيا" }, { "text": "هعيش في إسبانيا" }, { "text": "بعيش في إسبانيا" }], "answer": 1, "explain": "me gustaría = نفسي/كنت حابب (شرطية للأمنية)." },
-  { "q": "ليه ¿Podrías ayudarme? أأدب من ¿Puedes ayudarme?؟", "options": [{ "text": "لأن condicional بيلين الطلب" }, { "text": "لأنها أطول" }, { "text": "مفيش فرق" }], "answer": 0, "explain": "الشرطية بتخلي الطلب مؤدب وناعم زي (ممكن لو سمحت)." },
+  { "q": "ليه ¿Podrías ayudarme? أكثر أدبًا من ¿Puedes ayudarme?؟", "options": [{ "text": "لأن condicional بيلين الطلب" }, { "text": "لأنها أطول" }, { "text": "مفيش فرق" }], "answer": 0, "explain": "الشرطية بتخلي الطلب مؤدب وناعم زي (ممكن لو سمحت)." },
   { "q": "Yo que tú, estudiaría más معناها:", "options": [{ "text": "أنا ذاكرت أكتر" }, { "text": "لو كنت مكانك، هذاكر أكتر (نصيحة)" }, { "text": "هذاكر معاك" }], "answer": 1, "explain": "Yo que tú + condicional = أشهر صيغة نصيحة في الإسباني." }
  ],
  "exercises": [
