@@ -155,6 +155,163 @@ CURRICULUM.push(
  ]
 },
 {
+ "id": "c1-futuro-perfecto",
+ "level": "C1",
+ "skill": "core",
+ "nav": "habrá llegado: الاستنتاج",
+ "title": "Futuro y condicional compuesto: الاستنتاج عن الماضي",
+ "subtitle": "habrá llegado، habría salido — إزاي تخمّن وتحاسب بلباقة",
+ "blocks": [
+  { "type": "p", "text": "في C1 بتستخدم زمنين بشكل غير حرفي: futuro compuesto للاستنتاج عن حاجة حصلت أو بتحصل دلوقتي، وcondicional compuesto للاستنتاج في الماضي وللعتاب المهذب. الفرق بينهم مش في الشكل، هو في وجهة النظر." },
+  { "type": "h", "text": "التكوين" },
+  { "type": "list", "items": [
+   "futuro compuesto = habré / habrás / habrá / habremos / habréis / habrán + participio",
+   "condicional compuesto = habría / habrías / habría / habríamos / habríais / habrían + participio",
+   "الـ participio زي ما هو: hablado, comido, vivido، والشواذ hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto"
+  ]},
+  { "type": "h", "text": "futuro compuesto: استنتاج عن الحاضر أو الماضي القريب" },
+  { "type": "ex", "items": [
+   ["Habrá llegado ya; vive a cinco minutos.", "لا بد أنه وصل خلاص؛ ساكن على خمس دقايق"],
+   ["A estas horas ya habrán terminado la reunión.", "على الأغلب خلصوا الاجتماع دلوقتي"],
+   ["¿No contesta? Se habrá quedado dormido.", "مش بيرد؟ غالبًا نام"],
+   ["Ya se habrá enterado de la noticia.", "غالبًا عرف الخبر خلاص"]
+  ]},
+  { "type": "h", "text": "المعنى الحرفي: حاجة هتخلص قبل وقت في المستقبل" },
+  { "type": "ex", "items": [
+   ["Para 2030 habremos terminado la obra.", "بحلول 2030 هنكون خلصنا المشروع"],
+   ["Cuando llegues, ya habré preparado la cena.", "لما توصل، هكون جهزت العشا"],
+   ["Dentro de dos horas habrá salido el sol.", "بعد ساعتين تكون الشمس طلعت"]
+  ]},
+  { "type": "h", "text": "condicional compuesto: استنتاج في الماضي وعتاب" },
+  { "type": "table", "head": ["الاستخدام", "مثال", "المعنى"], "rows": [
+   ["استنتاج عن الماضي", "Supongo que habría terminado antes de las diez.", "أظن إنه كان خلص قبل العشرة"],
+   ["عتاب مهذب", "Habrías podido avisarme.", "كان ممكن تنبهني"],
+   ["نتيجة افتراضية", "Si hubiera estudiado, habría aprobado.", "لو كان ذاكر، كان نجح"],
+   ["تخفيف الرفض", "Habría preferido no decirlo.", "كنت أفضل إني ما قلتوش"]
+  ]},
+  { "type": "note", "text": "الفرق العملي: `habrá llegado` = استنتاج دلوقتي عن حاجة قريبة. `habría llegado` = استنتاج من نقطة في الماضي، أو نتيجة افتراض. ولو بتتكلم عن يقين ماضي، استخدم pluscuamperfecto: `Había llegado antes de las diez` (واقعة) مش habría." }
+ ],
+ "quiz": [
+  { "q": "«¿No está? ___ (salir) ya.» — استنتاج", "options": [{ "text": "Habrá salido" }, { "text": "Habría salido" }, { "text": "Había salido" }, { "text": "Haya salido" }], "answer": 0, "explain": "استنتاج عن الحاضر/الماضي القريب: habrá + participio." },
+  { "q": "«Para 2030 ___ (terminar) el proyecto.»", "options": [{ "text": "habríamos terminado" }, { "text": "habremos terminado" }, { "text": "habíamos terminado" }, { "text": "hayamos terminado" }], "answer": 1, "explain": "مستقبل + إتمام قبل وقت: futuro compuesto." },
+  { "q": "«___ podido avisarme» — عتاب", "options": [{ "text": "Habrás" }, { "text": "Habrías" }, { "text": "Habías" }, { "text": "Hubieras" }], "answer": 1, "explain": "العتاب المهذب بـ condicional compuesto: habrías podido." },
+  { "q": "«Si hubiera estudiado, ___ (aprobar).»", "options": [{ "text": "habría aprobado" }, { "text": "habrá aprobado" }, { "text": "había aprobado" }, { "text": "aprobaría" }], "answer": 0, "explain": "نتيجة افتراضية في الماضي: condicional compuesto." },
+  { "q": "أنهي جملة بتعبّر عن واقعة مش استنتاج؟", "options": [{ "text": "Habrá llegado tarde, seguramente." }, { "text": "Había llegado tarde, me lo dijo él." }, { "text": "Habría llegado tarde, supongo." }, { "text": "Habrá salido ya." }], "answer": 1, "explain": "pluscuamperfecto = واقعة ماضية مؤكدة؛ الباقي استنتاجات." },
+  { "q": "«Ya se habrá enterado» معناها؟", "options": [{ "text": "هيعرف بعدين" }, { "text": "غالبًا عرف خلاص" }, { "text": "كان عرف" }, { "text": "لو عرف" }], "answer": 1, "explain": "futuro compuesto للاستنتاج عن حاجة قريبة." }
+ ],
+ "exercises": [
+  { "task": "أكمل بالزمن المناسب: futuro compuesto ولا condicional compuesto.", "hint": "استنتاج دلوقتي؟ futuro compuesto. استنتاج في الماضي أو نتيجة افتراض؟ condicional compuesto.", "code": "1) No encuentro las llaves; (yo, dejarlas) ___ en el coche. → las habré dejado\n2) Pensé que ya (ellos, salir) ___. → habrían salido\n3) Cuando llegues a casa, yo ya (preparar) ___ la cena. → habré preparado\n4) (tú, poder) ___ llamarme, ¿no? → Habrías podido\n5) A estas horas el avión ya (aterrizar) ___. → habrá aterrizado", "why": "الاختيار بيعتمد على نقطة النظر: من دلوقتي (habrá) ولا من نقطة في الماضي (habría)." },
+  { "task": "حوّل الاستنتاجات دي لصيغة futuro compuesto أو condicional compuesto حسب السياق.", "hint": "لو الجملة فيها فعل ماضي (dijo, pensé) النتيجة بتبقى habría.", "code": "1) Seguramente ya terminó el informe.\n→ Seguramente ya habrá terminado el informe.\n2) Imagino que salió antes de las ocho.\n→ Imagino que habría salido antes de las ocho.\n3) Supongo que ya se enteraron.\n→ Supongo que ya se habrán enterado.", "why": "الصيغة دي بتخلي الاستنتاج مهذب ومش قطعي، وده اللي بيفرق بين C1 وB2." }
+ ]
+},
+{
+ "id": "c1-relativo-subj",
+ "level": "C1",
+ "skill": "core",
+ "nav": "subjuntivo في الجمل الوصلية",
+ "title": "subjuntivo في الجمل الوصلية: المرجع المعلوم والمجهول",
+ "subtitle": "busco a alguien que sepa — ولا conozco a alguien que sabe",
+ "blocks": [
+  { "type": "p", "text": "القاعدة الحاكمة في الجملة الوصلية: لو الاسم اللي قبلها موجود ومعروف، الفعل indicativo. لو مش موجود، أو مش محدد، أو مستبعد، الفعل subjuntivo. نفس الجملة بتتقلب بتغيير كلمة واحدة." },
+  { "type": "h", "text": "معلوم ولا مجهول؟" },
+  { "type": "table", "head": ["الجملة", "المزاج", "السبب"], "rows": [
+   ["Conozco a alguien que habla cinco idiomas.", "indicativo", "الشخص موجود وأنا أعرفه"],
+   ["Busco a alguien que hable cinco idiomas.", "subjuntivo", "مش عارف إذا كان موجود"],
+   ["Tengo un amigo que vive en Madrid.", "indicativo", "صديق محدد موجود"],
+   ["Quiero un amigo que viva en Madrid.", "subjuntivo", "مش محدد، أمنية"],
+   ["No hay nadie que pueda ayudarme.", "subjuntivo", "المرجع منفي/معدوم"],
+   ["Hay alguien que puede ayudarte.", "indicativo", "المرجع موجود"]
+  ]},
+  { "type": "h", "text": "أنماط لازم تحفظها" },
+  { "type": "ex", "items": [
+   ["Necesito un piso que tenga terraza.", "محتاج شقة فيها تراس (لسه مش لاقيها)"],
+   ["¿Hay algún médico que hable árabe?", "فيه دكتور بيتكلم عربي؟"],
+   ["No conozco a nadie que sepa eso.", "مش أعرف حد يعرف ده"],
+   ["El que quiera venir, que avise.", "اللي عايز ييجي يبلّغ"],
+   ["Es el mejor libro que haya leído.", "أحسن كتاب قريته (مع أفعل التفضيل)"],
+   ["Buscamos a alguien que trabaje los fines de semana.", "بندور على حد يشتغل نهاية الأسبوع"]
+  ]},
+  { "type": "h", "text": "بعد التفضيل: الفرق بين الحالتين" },
+  { "type": "p", "text": "مع أفعل التفضيل، الاتنين ممكنين والمعنى بيفرق: `Es el mejor libro que he leído` = من ضمن اللي قريتهم (واقعة)، و`Es el mejor libro que haya leído` = من أي كتاب ممكن أقراه، نبرة أوسع وأكثر تواضعًا. الاختيار أسلوبي في C1، مش غلط وصح." },
+  { "type": "note", "text": "خد بالك من حاجة سهلة بتتفوت: لو الجملة الوصلية بتتكلم عن مستقبل، subjuntivo حتى لو المرجع معروف: `Cuando llegue el paquete, avísame` — وكذلك `El día que vengas, te lo doy`." }
+ ],
+ "quiz": [
+  { "q": "«Busco a alguien que ___ (saber) francés.»", "options": [{ "text": "sabe" }, { "text": "sepa" }, { "text": "sabrá" }, { "text": "supiera" }], "answer": 1, "explain": "المرجع مجهول (بدور على حد) → subjuntivo." },
+  { "q": "«Conozco a alguien que ___ (hablar) cinco idiomas.»", "options": [{ "text": "hable" }, { "text": "habla" }, { "text": "hablará" }, { "text": "hablara" }], "answer": 1, "explain": "الشخص موجود ومعروف → indicativo." },
+  { "q": "«No hay nadie que ___ (poder) ayudarme.»", "options": [{ "text": "puede" }, { "text": "pueda" }, { "text": "podrá" }, { "text": "podría" }], "answer": 1, "explain": "مرجع منفي (لا يوجد أحد) → subjuntivo." },
+  { "q": "«Necesito un piso que ___ (tener) terraza.»", "options": [{ "text": "tiene" }, { "text": "tenga" }, { "text": "tendrá" }, { "text": "tuviera" }], "answer": 1, "explain": "مواصفات مطلوبة لشيء غير محدد → subjuntivo." },
+  { "q": "«¿Hay algún médico que ___ (hablar) árabe?»", "options": [{ "text": "habla" }, { "text": "hable" }, { "text": "hablará" }, { "text": "hablaba" }], "answer": 1, "explain": "سؤال عن وجود غير مؤكد → subjuntivo." },
+  { "q": "«Cuando ___ (llegar) el paquete, avísame.»", "options": [{ "text": "llega" }, { "text": "llegue" }, { "text": "llegará" }, { "text": "llegaba" }], "answer": 1, "explain": "حدث مستقبلي → subjuntivo حتى لو المرجع معروف." }
+ ],
+ "exercises": [
+  { "task": "اختار indicativo ولا subjuntivo، واشرح السبب في كلمة.", "hint": "اسأل: المرجع موجود ومحدد؟ ولا بدور عليه/منفي/مستقبل؟", "code": "1) Tengo un amigo que (vivir) ___ en Madrid. → vive (موجود ومحدد)\n2) Quiero un amigo que (vivir) ___ en Madrid. → viva (أمنية غير محددة)\n3) No conozco a nadie que (saber) ___ ruso. → sepa (منفي)\n4) Hay una tienda que (vender) ___ pan integral. → vende (موجودة)\n5) Buscamos a alguien que (trabajar) ___ los sábados. → trabaje (غير محدد)", "why": "نفس الفعل بيتغير مزاجه بتغير وجود المرجع، مش بتغير الزمن." },
+  { "task": "اكتب أربع جمل من حياتك: جملتين بمرجع معلوم (indicativo) وجملتين بمرجع مجهول (subjuntivo).", "hint": "استخدم conozco/tengo للمعلوم، وbusco/necesito/no hay للمجهول.", "code": "1) Conozco a una persona que habla alemán muy bien. (معلوم)\n2) Tengo un vecino que trabaja en un banco. (معلوم)\n3) Busco un curso que me prepare para el examen. (مجهول)\n4) No hay ningún restaurante en esta calle que sirva comida árabe. (منفي)", "why": "التدريب على الحالتين جنب بعض هو اللي يثبّت القاعدة." }
+ ]
+},
+{
+ "id": "c1-preposiciones",
+ "level": "C1",
+ "skill": "core",
+ "nav": "حروف الجر مع الأفعال",
+ "title": "حروف الجر مع الأفعال: depender de، insistir en، contar con",
+ "subtitle": "الفعل بيحدد الحرف — وأشهر أخطاء por وpara",
+ "blocks": [
+  { "type": "p", "text": "في الإسباني كل فعل له حرف جر ثابت بيتغيرش بتغير المعنى. اللي بيتعلم القواعد بس بيقع هنا: الفعل صح والحرف غلط، والجملة بتبقى غريبة. القايمة دي هي اللي بتتكرر في الامتحانات والشغل." },
+  { "type": "h", "text": "أفعال بـ de" },
+  { "type": "ex", "items": [
+   ["depender de", "يعتمد على — Depende de ti."],
+   ["tratarse de", "الأمر يتعلق بـ — Se trata de un problema técnico."],
+   ["quejarse de", "يشتكي من — Se queja del ruido."],
+   ["arrepentirse de", "يندم على — Me arrepiento de lo que dije."],
+   ["darse cuenta de", "يلاحظ — No me di cuenta del error."],
+   ["dejar de", "يبطّل — Dejó de fumar."]
+  ]},
+  { "type": "h", "text": "أفعال بـ en" },
+  { "type": "ex", "items": [
+   ["insistir en", "يصر على — Insistió en pagar."],
+   ["consistir en", "يتمثل في — El plan consiste en reducir costes."],
+   ["confiar en", "يثق في — Confío en tu criterio."],
+   ["pensar en", "يفكر في — Pienso en cambiar de trabajo."],
+   ["influir en", "يؤثر في — El clima influye en el ánimo."],
+   ["tardar en", "يتأخر في — Tardó en contestar."]
+  ]},
+  { "type": "h", "text": "أفعال بـ con و a و por" },
+  { "type": "table", "head": ["الفعل", "المعنى", "مثال"], "rows": [
+   ["contar con", "يعوّل على", "Cuento con tu apoyo."],
+   ["soñar con", "يحلم بـ", "Sueño con viajar a Japón."],
+   ["casarse con", "يتجوز", "Se casó con una ingeniera."],
+   ["acostumbrarse a", "يتعود على", "Me acostumbré al horario."],
+   ["oponerse a", "يعارض", "Se opuso a la propuesta."],
+   ["renunciar a", "يتنازل عن", "Renunció al puesto."],
+   ["preocuparse por", "يقلق على", "Se preocupa por sus padres."],
+   ["interesarse por", "يهتم بـ", "Se interesa por la historia."]
+  ]},
+  { "type": "h", "text": "الفخ: por وpara مع نفس الفعل" },
+  { "type": "table", "head": ["التعبير", "المعنى", "مثال"], "rows": [
+   ["estar para + مصدر", "على وشك", "Estoy para salir."],
+   ["estar por + مصدر", "لسه ما عملش (أمريكا اللاتينية) / ميال لـ", "Está por decidir."],
+   ["preguntar por", "يسأل عن", "Preguntó por ti."],
+   ["preocuparse por", "يقلق على", "Me preocupo por él."],
+   ["luchar por", "يناضل من أجل", "Luchan por sus derechos."],
+   ["gracias por", "شكرًا على", "Gracias por venir."],
+   ["para + مصدر", "لكي", "Estudio para aprobar."]
+  ]},
+  { "type": "note", "text": "أشهر غلطة: «depende en» — الصح `depende de`. وتانية: «pensar de» معناها «رأيه في» (`¿Qué piensas de esto?`) بينما `pensar en` معناها «بيفكر في/بيفكر يعمل». الاتنين صح، لكن المعنى مختلف تمامًا." }
+ ],
+ "quiz": [
+  { "q": "«Depende ___ ti.»", "options": [{ "text": "en" }, { "text": "de" }, { "text": "a" }, { "text": "con" }], "answer": 1, "explain": "depender de، الحرف ثابت مهما تغير المعنى." },
+  { "q": "«Insistió ___ pagar la cuenta.»", "options": [{ "text": "de" }, { "text": "en" }, { "text": "a" }, { "text": "por" }], "answer": 1, "explain": "insistir en + مصدر = يصر على." },
+  { "q": "«Cuento ___ tu apoyo.»", "options": [{ "text": "de" }, { "text": "en" }, { "text": "con" }, { "text": "por" }], "answer": 2, "explain": "contar con = يعوّل على." },
+  { "q": "«Se queja ___ ruido.»", "options": [{ "text": "de" }, { "text": "en" }, { "text": "por" }, { "text": "a" }], "answer": 0, "explain": "quejarse de = يشتكي من." },
+  { "q": "«Estoy ___ salir» بمعنى على وشك الخروج", "options": [{ "text": "por" }, { "text": "para" }, { "text": "en" }, { "text": "a" }], "answer": 1, "explain": "estar para + مصدر = على وشك. estar por = لسه ما عملش/ميال لـ." },
+  { "q": "«¿Qué piensas ___ esta idea?» (رأيك إيه في)", "options": [{ "text": "en" }, { "text": "de" }, { "text": "sobre de" }, { "text": "a" }], "answer": 1, "explain": "pensar de = رأيه في. pensar en = بيفكر في/بيفكر يعمل." }
+ ],
+ "exercises": [
+  { "task": "حط حرف الجر الصح لكل فعل.", "hint": "القايمة محفوظة: depender de، insistir en، contar con، acostumbrarse a، preocuparse por.", "code": "1) Depende ___ lo que decidas. → de\n2) Insistió ___ venir con nosotros. → en\n3) No me acostumbro ___ madrugar. → a\n4) Se preocupa ___ su hermano. → por\n5) Cuento ___ vosotros para el proyecto. → con\n6) Se arrepintió ___ no haber estudiado. → de", "why": "الحرف جزء من الفعل، مش اختيار حر؛ تغييره بيغير المعنى أو بيكسر الجملة." },
+  { "task": "صحّح الجمل دي اللي فيها حرف جر غلط.", "hint": "كل جملة فيها حرف واحد غلط، والصح في القايمة.", "code": "1) Depende en el tiempo. → Depende del tiempo.\n2) Insiste de que le escuchemos. → Insiste en que le escuchemos.\n3) Confío de ti. → Confío en ti.\n4) Se preocupa de sus padres. → Se preocupa por sus padres.\n5) Tardó en contestar. → ✓ (صح، مفيش تغيير)", "why": "تصحيح الحروف دي أسرع تحسين في دقة الكتابة، وبيبان فورًا في تصحيح الامتحانات." }
+ ]
+},
+{
  "id": "c1-listen",
  "level": "C1",
  "skill": "listening",
