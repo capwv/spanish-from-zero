@@ -96,7 +96,7 @@ CURRICULUM.push(
   ]},
   { "type": "h", "text": "الطلب المؤدب" },
   { "type": "ex", "items": [
-   ["¿Podrías ayudarme?", "ممكن تساعدني؟ (أأدب من ¿Puedes...?)"],
+   ["¿Podrías ayudarme?", "ممكن تساعدني؟ (أكثر أدبًا من ¿Puedes...?)"],
    ["Me gustaría un café, por favor.", "كنت عايز قهوة لو سمحت"],
    ["¿Sería posible cambiar la cita?", "ممكن نغيّر الموعد؟"],
    ["¿Te importaría abrir la ventana?", "هتضايق لو فتحت الشباك؟"],
@@ -322,7 +322,7 @@ CURRICULUM.push(
   ]}
  ],
  "quiz": [
-  { "q": "Pienso que... معناها:", "options": [{ "text": "أنا فاكر إن..." }, { "text": "شايف إن..." }, { "text": "سمعت إن..." }], "answer": 1, "explain": "pensar que = يفكر/يشايف إن، من أشهر صيغ الرأي." },
+  { "q": "Pienso que... معناها:", "options": [{ "text": "أنا فاكر إن..." }, { "text": "شايف إن..." }, { "text": "سمعت إن..." }], "answer": 1, "explain": "pensar que = يعتقد/شايف إن، من أشهر صيغ الرأي." },
   { "q": "عايز تعترض بأدب:", "options": [{ "text": "¡No!" }, { "text": "No estoy de acuerdo. Creo que..." }, { "text": "Cállate" }], "answer": 1, "explain": "No estoy de acuerdo + creo que = اعتراض مؤدب وواضح." },
   { "q": "¿Qué es lo que más te gustó? معناها:", "options": [{ "text": "إيه اللي عملته؟" }, { "text": "أكتر حاجة عجبتك إيه؟" }, { "text": "إنت فين؟" }], "answer": 1, "explain": "سؤال كلاسيكي بعد أي حكاية: أكتر حاجة عجبتك." },
   { "q": "En mi opinión بتستخدم لـ:", "options": [{ "text": "الحكي" }, { "text": "الرأي" }, { "text": "التحية" }], "answer": 1, "explain": "بتمهد بيها رأيك الشخصي." }
