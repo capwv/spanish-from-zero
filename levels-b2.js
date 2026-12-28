@@ -2,6 +2,160 @@ var CURRICULUM = window.CURRICULUM || [];
 window.CURRICULUM = CURRICULUM;
 CURRICULUM.push(
 {
+ "id": "b2-subj-imp",
+ "level": "B2",
+ "skill": "core",
+ "nav": "imperfecto de subjuntivo",
+ "title": "Imperfecto de subjuntivo: الافتراض والطلب المؤدب",
+ "subtitle": "si tuviera، ojalá lloviera، como si fuera، quisiera pedirle",
+ "blocks": [
+  { "type": "p", "text": "الـ imperfecto de subjuntivo هو اللي بيفتح باب الكلام غير الواقعي: «لو كان»، «يا ريت»، «كأنه». وهو أهم زمن في B2، لأنه الأساس اللي بيتني عليه الافتراض كله والطلب المؤدب جدًا." },
+  { "type": "h", "text": "التصريف: من صيغة ellos في الماضي" },
+  { "type": "list", "items": [
+   "خد الفعل في صيغة ellos من pretérito indefinido، شيل الـ -ron، وحط: -ra, -ras, -ra, -ramos, -rais, -ran",
+   "`hablaron` → hablara, hablaras, hablara, habláramos, hablarais, hablaran",
+   "`comieron` → comiera, comieras, comiera, comiéramos, comierais, comieran",
+   "فيه صيغة تانية بنفس المعنى بـ -se: hablase, comiese, viviese. الاختيار بينهم أسلوبي، والـ -ra هي الأكثر شيوعًا في الكلام."
+  ]},
+  { "type": "h", "text": "الشواذ (نفس شواذ الماضي)" },
+  { "type": "table", "head": ["الفعل", "ellos (الماضي)", "imperfecto de subjuntivo"], "rows": [
+   ["ser / ir", "fueron", "fuera"],
+   ["tener", "tuvieron", "tuviera"],
+   ["hacer", "hicieron", "hiciera"],
+   ["decir", "dijeron", "dijera"],
+   ["poder", "pudieron", "pudiera"],
+   ["querer", "quisieron", "quisiera"],
+   ["venir", "vinieron", "viniera"],
+   ["saber", "supieron", "supiera"],
+   ["estar", "estuvieron", "estuviera"],
+   ["dar", "dieron", "diera"],
+   ["traer", "trajeron", "trajera"]
+  ]},
+  { "type": "h", "text": "أربعة استخدامات أساسية" },
+  { "type": "ex", "items": [
+   ["الافتراض: Si tuviera tiempo, viajaría más.", "لو كان عندي وقت، كنت سافرت أكتر (غير واقعي)"],
+   ["التمني: Ojalá lloviera mañana.", "يا ريت كانت شتت بكره (أمنية بعيدة)"],
+   ["المقارنة الخيالية: Habla como si fuera el jefe.", "بيتكلم كأنه المدير (وهو مش المدير)"],
+   ["الطلب المؤدب جدًا: Quisiera pedirle un favor.", "كنت عايز أطلب من حضرتك خدمة (أرقى من Quiero)"]
+  ]},
+  { "type": "h", "text": "مع أفعال الماضي: تتابع الأزمنة" },
+  { "type": "table", "head": ["الجملة الرئيسية", "الجملة التابعة", "مثال"], "rows": [
+   ["مضارع + subjuntivo presente", "فعل تابع في المضارع", "Espero que vengas."],
+   ["ماضي + imperfecto de subjuntivo", "فعل تابع في الماضي", "Esperaba que vinieras."],
+   ["شرط واقعي", "si + presente", "Si tengo tiempo, te llamo."],
+   ["شرط غير واقعي", "si + imperfecto de subjuntivo + condicional", "Si tuviera tiempo, te llamaría."]
+  ]},
+  { "type": "note", "text": "خد بالك من الفرق: `ojalá llueva` = أتمنى إنها تشتي (ممكن)، و`ojalá lloviera` = يا ريت كانت شتت (أبعد أو مستحيل). و`como si` دايمًا بياخد imperfecto de subjuntivo في الماضي/الحاضر: `como si nada hubiera pasado`." }
+ ],
+ "quiz": [
+  { "q": "«Si ___ (tener) más dinero, compraría una casa.»", "options": [{ "text": "tengo" }, { "text": "tendría" }, { "text": "tuviera" }, { "text": "tenga" }], "answer": 2, "explain": "الافتراض غير الواقعي: si + imperfecto de subjuntivo (tuviera)، وبعدين condicional." },
+  { "q": "«Ojalá ___ (llover) mañana.» — أمنية بعيدة", "options": [{ "text": "llueve" }, { "text": "llueva" }, { "text": "lloviera" }, { "text": "lloverá" }], "answer": 2, "explain": "ojalá + imperfecto de subjuntivo = أمنية بعيدة/غير محتملة. ojalá + presente = أرجح." },
+  { "q": "«Habla como si ___ (ser) el jefe.»", "options": [{ "text": "es" }, { "text": "era" }, { "text": "fuera" }, { "text": "sea" }], "answer": 2, "explain": "como si + imperfecto de subjuntivo دايمًا، وser → fuera." },
+  { "q": "صيغة imperfecto de subjuntivo لـ `decir` (هو)؟", "options": [{ "text": "decía" }, { "text": "dijera" }, { "text": "diga" }, { "text": "diría" }], "answer": 1, "explain": "من dijeron → dijera. الشواذ بتيجي من جذر الماضي." },
+  { "q": "«Esperaba que ___ (venir) a la fiesta.»", "options": [{ "text": "vengas" }, { "text": "vinieras" }, { "text": "vendrías" }, { "text": "viniste" }], "answer": 1, "explain": "الفعل الرئيسي في الماضي (esperaba) → الفعل التابع imperfecto de subjuntivo: vinieras." },
+  { "q": "«Quisiera pedirle un favor» أسلوبها إيه؟", "options": [{ "text": "طلب مباشر وقاسي" }, { "text": "طلب مؤدب جدًا" }, { "text": "أمر" }, { "text": "سؤال عن الماضي" }], "answer": 1, "explain": "quisiera (imperfecto de subjuntivo) بتخلي الطلب أرقى وأبعد: كنت عايز أطلب منك." }
+ ],
+ "exercises": [
+  { "task": "حوّل الأفعال لـ imperfecto de subjuntivo.", "hint": "ابدأ من صيغة ellos في الماضي، شيل -ron، وحط -ra.", "code": "1) (yo, poder) ___ ayudarte mañana. → pudiera\n2) Si (nosotros, saber) ___ la verdad, habríamos actuado distinto. → supiéramos\n3) Ojalá (tú, estar) ___ aquí ahora. → estuvieras\n4) Me habló como si (él, conocer) ___ a mi familia. → conociera\n5) (usted, querer) ___ un café, por favor. → Quisiera", "why": "الجذر من الماضي (pudieron, supieron, estuvieron, conoció) والنهايات -ra. وquiere → quisiera هي صيغة الطلب المؤدب." },
+  { "task": "أكمل الجمل بالافتراض الصحيح: si + imperfecto de subjuntivo + condicional.", "hint": "الشق الأول بعد si بياخد -ra، والتاني condicional.", "code": "1) Si (yo, ser) ___ tú, (hablar) ___ con el profesor.\n→ Si fuera tú, hablaría con el profesor.\n2) Si (ellos, tener) ___ más tiempo, (visitar) ___ el museo.\n→ Si tuvieran más tiempo, visitarían el museo.\n3) Si (tú, venir) ___ antes, (poder) ___ verlo.\n→ Si vinieras antes, podrías verlo.", "why": "نفس التركيبة في كل مرة: si + imperfecto de subjuntivo → condicional. لو استخدمت condicional بعد si، الجملة تبقى غلط." }
+ ]
+},
+{
+ "id": "b2-perifrasis",
+ "level": "B2",
+ "skill": "core",
+ "nav": "التراكيب الفعلية: perífrasis",
+ "title": "Perífrasis verbales: الأفعال المركبة اللي بتغير المعنى",
+ "subtitle": "estar + gerundio، ir a، acabar de، volver a، ponerse / volverse / hacerse",
+ "blocks": [
+  { "type": "p", "text": "الإسباني بيبني معاني كتير بفعل مساعد + مصدر أو gerundio. التركيبات دي (perífrasis) بتحدد إذا الحاجة بتحصل دلوقتي، قربت تحصل، حصلت حالًا، أو بتتكرر. الفرق بينها وبين الفعل البسيط مش شكلي، هو معنى." },
+  { "type": "h", "text": "التركيبات الزمنية" },
+  { "type": "table", "head": ["التركيبة", "المعنى", "مثال"], "rows": [
+   ["estar + gerundio", "بيحصل دلوقتي", "Estoy leyendo un libro. = بقرا كتاب دلوقتي"],
+   ["ir a + مصدر", "هيحصل قريبًا", "Voy a llamarte. = هتصل بيك"],
+   ["acabar de + مصدر", "حصل حالًا", "Acabo de llegar. = وصلت حالًا"],
+   ["volver a + مصدر", "يعيد الفعل", "Volvió a llamar. = اتصل تاني"],
+   ["dejar de + مصدر", "يبطل", "Dejé de fumar. = بطّلت التدخين"],
+   ["empezar a + مصدر", "يبدأ", "Empezó a llover. = بدأت تشتي"],
+   ["seguir + gerundio", "لسه بيكمل", "Sigue trabajando. = لسه شغال"],
+   ["llevar + مدة + gerundio", "بقاله مدة بيعمل", "Llevo dos horas esperando. = مستني بقالي ساعتين"],
+   ["soler + مصدر", "عادةً بيعمل", "Suelo desayunar café. = عادةً بفطر قهوة"]
+  ]},
+  { "type": "h", "text": "الـ gerundio: تكوينه وشواذه" },
+  { "type": "list", "items": [
+   "-ar → -ando: hablando — و -er/-ir → -iendo: comiendo, viviendo",
+   "شواذ: leer → leyendo، dormir → durmiendo، pedir → pidiendo، venir → viniendo، decir → diciendo، ir → yendo، poder → pudiendo",
+   "الضمائر بتلزق في الآخر: estoy leyéndolo = بقراه دلوقتي"
+  ]},
+  { "type": "h", "text": "أربع طرق تقول «بقى»" },
+  { "type": "table", "head": ["التركيبة", "نوع التغير", "مثال"], "rows": [
+   ["ponerse + صفة", "تغير مؤقت، انفعالي", "Se puso rojo. = احمرّ وجهه"],
+   ["volverse + صفة/اسم", "تغير تدريجي، غالبًا سلبي", "Se volvió arrogante. = بقى متعجرف"],
+   ["hacerse + اسم/صفة", "تغير بالإرادة أو بالتدرج الطبيعي", "Se hizo médico. = بقى دكتور"],
+   ["llegar a ser + اسم", "يصل لدرجة إنه يبقى", "Llegó a ser director. = وصل إنه يبقى مدير"]
+  ]},
+  { "type": "note", "text": "غلطتين شائعتين: `acabar de` معناها «لسه خلص»، مش «ينهي»: `Acabo de comer` = خلصت الأكل حالًا، ولو عايز «أخلص الأكل» قول `Termino de comer`. والتانية: `estar + gerundio` مش بديل للمضارع: `Trabajo en un banco` (شغلي) مش `Estoy trabajando en un banco` (شغال دلوقتي بس)." }
+ ],
+ "quiz": [
+  { "q": "«___ de llegar a casa.» — يعني وصلت حالًا", "options": [{ "text": "Voy" }, { "text": "Acabo" }, { "text": "Vuelvo" }, { "text": "Suelo" }], "answer": 1, "explain": "acabar de + مصدر = حصل حالًا: Acabo de llegar." },
+  { "q": "«Voy a estudiar» معناها؟", "options": [{ "text": "أنا بدرس دلوقتي" }, { "text": "هدرس (قريبًا)" }, { "text": "درست خلاص" }, { "text": "بدرس كل يوم" }], "answer": 1, "explain": "ir a + مصدر = المستقبل القريب." },
+  { "q": "«Se ___ médico después de diez años de estudio.»", "options": [{ "text": "puso" }, { "text": "volvió" }, { "text": "hizo" }, { "text": "estuvo" }], "answer": 2, "explain": "hacerse + مهنة = بقى (بجهد وإرادة). ponerse للصفة المؤقتة." },
+  { "q": "«Se puso rojo» تعني؟", "options": [{ "text": "بقى أحمر بشكل دائم" }, { "text": "احمرّ وجهه (لحظة)" }, { "text": "بقى دكتور" }, { "text": "لبس أحمر" }], "answer": 1, "explain": "ponerse + صفة = تغير مؤقت/انفعالي في اللحظة." },
+  { "q": "«Llevo tres años ___ en esta empresa.»", "options": [{ "text": "trabajo" }, { "text": "trabajando" }, { "text": "trabajar" }, { "text": "trabajado" }], "answer": 1, "explain": "llevar + مدة + gerundio: بقالي ٣ سنين بشتغل." },
+  { "q": "«Dejó de fumar» معناها؟", "options": [{ "text": "بدأ يدخن" }, { "text": "بطّل التدخين" }, { "text": "لسه بيدخن" }, { "text": "هيبدأ يدخن" }], "answer": 1, "explain": "dejar de + مصدر = يبطّل." }
+ ],
+ "exercises": [
+  { "task": "اختار التركيبة المناسبة من القائمة لكل جملة: acabo de / voy a / volvió a / dejó de / suelo.", "hint": "حدد المعنى الأول: حالًا؟ قريبًا؟ تاني؟ بطّل؟ عادة؟", "code": "1) ___ llamarte en cinco minutos. → Voy a\n2) ___ terminar el informe, ¿lo revisas? → Acabo de\n3) Mi hermano ___ estudiar inglés el año pasado. → dejó de\n4) ___ desayunar café con leche. → Suelo\n5) El niño ___ preguntar lo mismo. → volvió a", "why": "كل تركيبة بتحمل معنى زمني مختلف، والاختيار الغلط بيغير القصة كلها." },
+  { "task": "حوّل الجمل لاستخدام estar + gerundio، وغيّر الـ gerundio لو شاذ.", "hint": "الفعل المساعد estar + gerundio، وخد بالك من leyendo / durmiendo / pidiendo.", "code": "1) Leo el periódico. → Estoy leyendo el periódico.\n2) Duerme en el sofá. → Está durmiendo en el sofá.\n3) Piden ayuda. → Están pidiendo ayuda.\n4) Vienen a casa. → Están viniendo a casa.\n5) Trabajo en un banco. → ملاحظة: دي مهنة، مش حالة لحظية، فتفضل Trabajo في بنك.", "why": "estar + gerundio للحدث اللحظي؛ لو بتوصف مهنة أو عادة، الفعل البسيط أصح." }
+ ]
+},
+{
+ "id": "b2-relativos",
+ "level": "B2",
+ "skill": "core",
+ "nav": "الجمل الوصلية",
+ "title": "الجمل الوصلية: que، quien، el cual، cuyo",
+ "subtitle": "اللي بيوصف الاسم ويكمّل المعنى من غير جملة جديدة",
+ "blocks": [
+  { "type": "p", "text": "الجملة الوصلية (oración de relativo) بتوصف اسم قبلها من غير ما تعيده في جملة جديدة. الفرق بين que وel cual وcuyo مش ترف، هو وظيفة نحوية: كل واحد ليه مكان في الجملة." },
+  { "type": "h", "text": "الضمائر الأساسية" },
+  { "type": "table", "head": ["الضمير", "الاستخدام", "مثال"], "rows": [
+   ["que", "الأكثر شيوعًا، للأشخاص والأشياء", "El libro que compré es interesante."],
+   ["quien / quienes", "للأشخاص، خصوصًا بعد حرف جر أو في جملة تفسيرية", "El médico con quien hablé fue muy amable."],
+   ["el que / la que / los que", "ضمير وصل أو بعد حرف جر، وأيضًا بمعنى «اللي»", "El que llegue primero gana."],
+   ["el cual / la cual / los cuales", "بعد حرف جر طويل أو لتجنب اللبس، أسلوب أكتر رسمية", "La razón por la cual me fui no es importante."],
+   ["cuyo / cuya / cuyos / cuyas", "«اللي بتاعه» — الملكية، وبتطابق الاسم اللي بعدها", "El autor cuya novela ganó el premio es joven."],
+   ["donde", "للمكان", "La casa donde nací ya no existe."],
+   ["cuando", "للزمن (أقل شيوعًا من el día en que)", "Recuerdo el día cuando nos conocimos."]
+  ]},
+  { "type": "h", "text": "تفسيرية ولا محددة؟" },
+  { "type": "ex", "items": [
+   ["محددة (بدون فاصلة): Los estudiantes que estudiaron aprobaron.", "الطلبة اللي ذاكروا هم اللي نجحوا (مش كل الطلبة)"],
+   ["تفسيرية (بفاصلة): Los estudiantes, que estudiaron mucho, aprobaron.", "الطلبة — وكلهم ذاكروا كتير — نجحوا (كلهم)"],
+   ["الفاصلة بتغيّر المعنى تمامًا", "في الأولى بتحدد مجموعة، وفي التانية بتضيف معلومة عن الكل"]
+  ]},
+  { "type": "h", "text": "الضمير الوصلي المستقل: «اللي»" },
+  { "type": "list", "items": [
+   "`el que / la que` كفاعل: `El que quiera venir, que avise.` = اللي عايز ييجي يبلّغ.",
+   "`lo que` = «اللي» للمعنى المجرد: `Lo que dijiste fue importante.` = اللي قلته كان مهم.",
+   "`lo cual` = «وده/واللي» بيشير لجملة كاملة: `Llegó tarde, lo cual molestó a todos.`"
+  ]},
+  { "type": "note", "text": "غلطتين شائعتين: استخدام `que` بعد حرف جر — الصح `con quien` مش `con que` (لما نتكلم عن شخص). وتانية: `cuyo` بتطابق الاسم بعدها مش اللي قبلها: `la autora cuyas novelas...` (novelas جمع مؤنث → cuyas)، مش cuyos." }
+ ],
+ "quiz": [
+  { "q": "«El médico con ___ hablé fue muy amable.»", "options": [{ "text": "que" }, { "text": "quien" }, { "text": "cuyo" }, { "text": "cual" }], "answer": 1, "explain": "بعد حرف جر عن شخص: con quien. استخدام con que هنا غلط." },
+  { "q": "«El autor ___ novela ganó el premio es joven.»", "options": [{ "text": "que" }, { "text": "quien" }, { "text": "cuya" }, { "text": "el cual" }], "answer": 2, "explain": "الملكية: cuyo/cuya، وبتطابق الاسم بعدها (novela مفرد مؤنث → cuya)." },
+  { "q": "«___ llegue primero gana.» — يعني «اللي يوصل الأول»", "options": [{ "text": "Que" }, { "text": "El que" }, { "text": "Cuyo" }, { "text": "Lo cual" }], "answer": 1, "explain": "el que = «اللي» كضمير وصل مستقل، وفيها معنى الشرط." },
+  { "q": "«Llegó tarde, ___ molestó a todos.»", "options": [{ "text": "que" }, { "text": "quien" }, { "text": "lo cual" }, { "text": "cuyo" }], "answer": 2, "explain": "lo cual بيشير للجملة كلها (وصوله متأخر) مش لاسم واحد." },
+  { "q": "الفرق بين «Los alumnos que estudiaron aprobaron» و«Los alumnos, que estudiaron, aprobaron»؟", "options": [{ "text": "مفيش فرق" }, { "text": "الأولى تحدد مجموعة، والتانية معلومة عن الكل" }, { "text": "التانية غلط نحويًا" }, { "text": "الأولى للماضي والتانية للحاضر" }], "answer": 1, "explain": "الفاصلة بتحول الجملة من محددة (subset) لتفسيرية (all of them)." },
+  { "q": "«La razón por ___ me fui no es importante.»", "options": [{ "text": "que" }, { "text": "quien" }, { "text": "la cual" }, { "text": "cuya" }], "answer": 2, "explain": "بعد حرف جر لغير الأشخاص: por la cual (أو por la que)." }
+ ],
+ "exercises": [
+  { "task": "اختار الضمير الوصلي المناسب: que / quien / el que / la cual / cuyo / donde.", "hint": "شخص بعد حرف جر؟ ملكية؟ مكان؟ جملة كاملة؟", "code": "1) La chica con ___ bailé es de Asiut. → quien\n2) El piso ___ vivo es pequeño. → donde\n3) La empresa ___ director es mi tío está en El Cairo. → cuyo\n4) ___ estudie todos los días aprobará. → El que\n5) Las razones por ___ se fue son privadas. → las cuales\n6) El libro ___ leí ayer es tuyo. → que", "why": "كل ضمير له وظيفة: quien للأشخاص بعد حرف جر، cuyo للملكية، donde للمكان، el que بمعنى «اللي»." },
+  { "task": "اوصل الجملتين بجملة وصلية واحدة، وحافظ على المعنى.", "hint": "استبدل الاسم المكرر بالضمير المناسب، وحط فاصلة لو الجملة تفسيرية.", "code": "1) Compré un coche. El coche es eléctrico.\n→ El coche que compré es eléctrico.\n2) Mi vecino es médico. Su hija estudia conmigo.\n→ Mi vecino, cuya hija estudia conmigo, es médico.\n3) Fui a la ciudad. Nací en esa ciudad.\n→ Fui a la ciudad donde nací.\n4) Me dijo una cosa. Eso me sorprendió.\n→ Me dijo una cosa que me sorprendió. / Me dijo una cosa, lo cual me sorprendió.", "why": "الضمير بيشيل التكرار، والفاصلة بتحدد إذا كانت الجملة محددة ولا تفسيرية." }
+ ]
+},
+{
  "id": "b2-listen",
  "level": "B2",
  "skill": "listening",
