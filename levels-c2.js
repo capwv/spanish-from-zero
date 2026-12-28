@@ -2,6 +2,171 @@ var CURRICULUM = window.CURRICULUM || [];
 window.CURRICULUM = CURRICULUM;
 CURRICULUM.push(
 {
+ "id": "c2-conectores",
+ "level": "C2",
+ "skill": "core",
+ "nav": "روابط الخطاب المتقدمة",
+ "title": "روابط الخطاب: من sin embargo لـ a menos que",
+ "subtitle": "الروابط اللي بتبني الحجة، وكل واحد بسجل ومكان نحوي",
+ "blocks": [
+  { "type": "p", "text": "في C2 المشكلة مش إنك تعرف الرابط، هي إنك تختار الرابط اللي بيقول العلاقة الصح: تعارض، نتيجة، إضافة، شرط، أو تنازل. وكل واحد له سجل: بعضها كتابي بحت، وبعضها مقبول في الكلام." },
+  { "type": "h", "text": "التعارض والتنازل" },
+  { "type": "table", "head": ["الرابط", "المعنى", "مثال"], "rows": [
+   ["sin embargo", "لكن مع ذلك (كتابي)", "El plan era caro; sin embargo, lo aprobaron."],
+   ["no obstante", "برغم ذلك (أكثر رسمية)", "No obstante, la decisión sigue en pie."],
+   ["en cambio", "في المقابل", "Él es tímido; en cambio, su hermano no para de hablar."],
+   ["por el contrario", "على العكس", "No bajó; por el contrario, subió un 5%."],
+   ["aunque + indicativo", "مع إن (واقعة مؤكدة)", "Aunque llueve, salimos."],
+   ["aunque + subjuntivo", "حتى لو (احتمال)", "Aunque llueva, saldremos."],
+   ["por más que + subjuntivo", "مهما", "Por más que lo intento, no lo entiendo."]
+  ]},
+  { "type": "h", "text": "النتيجة والسبب" },
+  { "type": "ex", "items": [
+   ["por consiguiente / por lo tanto", "بالتالي (نتيجة مباشرة، كتابي)"],
+   ["de ahí que + subjuntivo", "ومن هنا إن (نتيجة مع subjuntivo)"],
+   ["dado que / puesto que", "بما إن (سبب معلوم)"],
+   ["en la medida en que", "بقدر ما / من حيث إن"],
+   ["ya que", "بما إن (سبب، مقبول في الكلام)"]
+  ]},
+  { "type": "h", "text": "الشرط والغرض" },
+  { "type": "table", "head": ["الرابط", "المعنى", "المزاج"], "rows": [
+   ["siempre que", "بشرط أن", "+ subjuntivo"],
+   ["a menos que", "إلا إذا", "+ subjuntivo"],
+   ["con tal de que", "بشرط إن", "+ subjuntivo"],
+   ["en caso de que", "في حال", "+ subjuntivo"],
+   ["a fin de que / para que", "عشان", "+ subjuntivo"],
+   ["de modo que", "بحيث / فـ", "+ indicativo (نتيجة) أو subjuntivo (غرض)"]
+  ]},
+  { "type": "h", "text": "الإضافة والترتيب" },
+  { "type": "ex", "items": [
+   ["asimismo", "كذلك (كتابي رسمي)"],
+   ["por añadidura", "زيادة على ذلك"],
+   ["en primer lugar / en segundo lugar", "أولًا / ثانيًا"],
+   ["por último / en suma", "أخيرًا / في المجمل"],
+   ["de hecho", "في الحقيقة (تصحيح أو توكيد)"]
+  ]},
+  { "type": "note", "text": "قاعدة المزاج: بعد a menos que وsiempre que وcon tal de que وen caso de que وpara que الفعل دايمًا subjuntivo. وبعد por consiguiente وsin embargo وno obstante الجملة عادية (indicativo)، لأنها ظروف مش حروف ربط. الغلط الأشهر: «a menos que vienes» — الصح a menos que vengas." }
+ ],
+ "quiz": [
+  { "q": "«___ que llueva, saldremos.» — يعني حتى لو شتت", "options": [{ "text": "Aunque" }, { "text": "Por consiguiente" }, { "text": "Sin embargo" }, { "text": "De ahí" }], "answer": 0, "explain": "aunque + subjuntivo = حتى لو (احتمال). aunque + indicativo = مع إن (واقعة)." },
+  { "q": "«A menos que ___ (venir) tú, no empiezo.»", "options": [{ "text": "vienes" }, { "text": "vengas" }, { "text": "vendrás" }, { "text": "vinieras" }], "answer": 1, "explain": "a menos que + subjuntivo دايمًا: vengas." },
+  { "q": "«El plan era caro; ___, lo aprobaron.»", "options": [{ "text": "por consiguiente" }, { "text": "sin embargo" }, { "text": "de ahí que" }, { "text": "a fin de que" }], "answer": 1, "explain": "تعارض بين الغلاء والموافقة: sin embargo (أو no obstante)." },
+  { "q": "«No bajó; ___, subió un 5%.» — يعني على العكس", "options": [{ "text": "por el contrario" }, { "text": "asimismo" }, { "text": "puesto que" }, { "text": "en caso de que" }], "answer": 0, "explain": "por el contrario = على العكس تمامًا." },
+  { "q": "«___ que + subjuntivo» بمعنى «ومن هنا إن»", "options": [{ "text": "De ahí" }, { "text": "Dado" }, { "text": "Siempre" }, { "text": "A fin" }], "answer": 0, "explain": "de ahí que + subjuntivo = نتيجة مستنتجة: De ahí que no quiera venir." },
+  { "q": "أنهي جملة فيها غلط في المزاج؟", "options": [{ "text": "Siempre que llegues temprano, avísame." }, { "text": "Con tal de que estudies, aprobarás." }, { "text": "En caso de que vienes, avísame." }, { "text": "Por más que lo intente, no puedo." }], "answer": 2, "explain": "en caso de que + subjuntivo: vengas، مش vienes." }
+ ],
+ "exercises": [
+  { "task": "اختار الرابط المناسب لكل فراغ: sin embargo / por consiguiente / a menos que / asimismo / dado que.", "hint": "حدد العلاقة: تعارض، نتيجة، شرط سلبي، إضافة، ولا سبب معلوم؟", "code": "1) La empresa creció un 20%; ___, contrató a diez personas. → por consiguiente\n2) El proyecto estaba aprobado; ___, nadie quería financiarlo. → sin embargo\n3) ___ que no llegues tarde, podemos empezar a las ocho. → A menos\n4) El informe es incompleto; ___, faltan datos del último trimestre. → asimismo\n5) ___ que la demanda bajó, redujeron la producción. → Dado", "why": "كل رابط بيحمل علاقة منطقية مختلفة، والاختيار الغلط بيغيّر معنى الحجة." },
+  { "task": "أعد كتابة الجمل دي بأسلوب كتابي راقٍ باستخدام روابط متقدمة.", "hint": "استبدل الروابط البسيطة (pero, porque, si) بالروابط الرسمية المناسبة.", "code": "1) El precio subió, pero la demanda no bajó.\n→ El precio subió; no obstante, la demanda no bajó.\n2) No vamos a firmar porque faltan datos.\n→ No vamos a firmar, dado que faltan datos.\n3) Te ayudo si me lo pides.\n→ Te ayudo siempre que me lo pidas.\n4) Llegó tarde, así que perdimos el tren.\n→ Llegó tarde; por consiguiente, perdimos el tren.", "why": "التحويل بيرفع السجل من الكلام العادي للكتابة التحليلية من غير ما يغيّر المعنى." }
+ ]
+},
+{
+ "id": "c2-nominal",
+ "level": "C2",
+ "skill": "core",
+ "nav": "الأسلوب الاسمي والرسمي",
+ "title": "الأسلوب الاسمي: إمتى تحوّل الفعل لاسم وإمتى لأ",
+ "subtitle": "estilo nominal مقابل estilo verbal — ولغة التقارير الرسمية",
+ "blocks": [
+  { "type": "p", "text": "الكتابة الرسمية في الإسباني بتحوّل الأفعال لأسماء: «se procedió a la clausura» بدل «se cerró». ده اسمه estilo nominal، وهو مطلوب في التقارير والعقود، لكنه بيقتل النص لو زاد. مهارة C2 إنك تعرف تعمل الاتنين وتختار." },
+  { "type": "h", "text": "التحويل: فعل → اسم" },
+  { "type": "table", "head": ["الفعل", "الاسم", "مثال رسمي"], "rows": [
+   ["cerrar", "el cierre / la clausura", "Se procedió al cierre de la sucursal."],
+   ["aumentar", "el aumento", "Se registró un aumento de la demanda."],
+   ["analizar", "el análisis", "Se llevó a cabo el análisis de los datos."],
+   ["decidir", "la decisión", "La decisión fue adoptada por unanimidad."],
+   ["realizar", "la realización", "La realización del proyecto duró dos años."],
+   ["mejorar", "la mejora", "Se observó una mejora significativa."]
+  ]},
+  { "type": "h", "text": "أفعال-حشو شائعة في الأسلوب الرسمي" },
+  { "type": "ex", "items": [
+   ["llevar a cabo", "ينفّذ (بدل hacer)"],
+   ["proceder a", "يشرع في (بدل empezar)"],
+   ["poner en marcha", "يشغّل / يطلق"],
+   ["hacer entrega de", "يسلّم (بدل entregar)"],
+   ["dar cumplimiento a", "ينفّذ التزامًا (لغة قانونية)"],
+   ["efectuar / realizar", "يقوم بـ (بدل hacer)"]
+  ]},
+  { "type": "h", "text": "نفس الجملة بأسلوبين" },
+  { "type": "table", "head": ["أسلوب اسمي (رسمي)", "أسلوب فعلي (واضح)"], "rows": [
+   ["Se procedió a la clausura de la sucursal.", "Se cerró la sucursal."],
+   ["Se llevó a cabo el análisis de los resultados.", "Se analizaron los resultados."],
+   ["La decisión fue adoptada tras la evaluación de las propuestas.", "Decidieron después de evaluar las propuestas."],
+   ["Se efectuó la entrega de la documentación.", "Se entregó la documentación."]
+  ]},
+  { "type": "h", "text": "إمتى تستخدمه وإمتى تتجنبه" },
+  { "type": "list", "items": [
+   "استخدمه: في تقرير رسمي، عقد، بيان صحفي، أو لما الفاعل مش مهم أو مش معروف",
+   "تجنبه: في الشرح والتعليم والمقال الرأي — بيبعد القارئ ويخفي مين اللي عمل إيه",
+   "علامة الخطر: جملة فيها أكتر من اسمين مشتقين من أفعال + فعل واحد بس (fue, se realizó, se procedió)",
+   "الحل: ارجع الفعل، وحدد الفاعل، وقصّر الجملة"
+  ]},
+  { "type": "note", "text": "خد بالك: الأسلوب الاسمي بيميل لإخفاء المسؤولية. «Se cometieron errores» مش بتقول مين غلط، و«el equipo cometió errores» بتقول. في التقرير اللي بيطلب مساءلة، الفاعل لازم يبان." }
+ ],
+ "quiz": [
+  { "q": "«Se procedió a la clausura de la sucursal» بالأسلوب الفعلي؟", "options": [{ "text": "Se cerró la sucursal." }, { "text": "La sucursal fue cerrada por alguien." }, { "text": "Se procede a cerrar." }, { "text": "Hay clausura de sucursal." }], "answer": 0, "explain": "الاسم clausura بيرجع فعل: cerró. الجملة أقصر وأوضح." },
+  { "q": "أنهي تعبير من أفعال الحشو الرسمية؟", "options": [{ "text": "llevar a cabo" }, { "text": "hacer" }, { "text": "cerrar" }, { "text": "decir" }], "answer": 0, "explain": "llevar a cabo = ينفّذ، بديل رسمي لـ hacer." },
+  { "q": "إمتى الأسلوب الاسمي مناسب؟", "options": [{ "text": "في شرح درس" }, { "text": "في تقرير رسمي أو عقد" }, { "text": "في محادثة مع صاحب" }, { "text": "في قصة قصيرة" }], "answer": 1, "explain": "الأسلوب الاسمي بيخصّ الكتابة الرسمية والإدارية." },
+  { "q": "«Se cometieron errores» فيها مشكلة إيه؟", "options": [{ "text": "مفيش مشكلة" }, { "text": "بتخفي مين اللي غلط" }, { "text": "الزمن غلط" }, { "text": "الـ participio غلط" }], "answer": 1, "explain": "المجهول من غير فاعل بيشيل المسؤولية، وده مطلوب تجنبه في تقرير مساءلة." },
+  { "q": "أنهي جملة أسلوبها فعلي واضح؟", "options": [{ "text": "Se llevó a cabo el análisis de los resultados." }, { "text": "Se analizaron los resultados." }, { "text": "Se procedió al análisis." }, { "text": "Se efectuó el análisis." }], "answer": 1, "explain": "الفعل analizaron مباشر، من غير اسم مشتق ولا حشو." },
+  { "q": "علامة خطر الأسلوب الاسمي الزايد؟", "options": [{ "text": "جملة فيها فعلين" }, { "text": "جملة فيها أسماء مشتقة كتير وفعل واحد" }, { "text": "جملة فيها صفة" }, { "text": "جملة فيها رابط" }], "answer": 1, "explain": "تراكم الأسماء المشتقة مع فعل واحد = جملة ثقيلة ومبهمة." }
+ ],
+ "exercises": [
+  { "task": "حوّل الجمل الرسمية دي لأسلوب فعلي واضح.", "hint": "شيل الاسم المشتق، رجّع الفعل، وحدد الفاعل لو معروف.", "code": "1) Se llevó a cabo la revisión de los contratos. → Se revisaron los contratos.\n2) La decisión fue adoptada por el comité. → El comité tomó la decisión.\n3) Se efectuó la entrega de la documentación al cliente. → Se entregó la documentación al cliente.\n4) Se procedió a la apertura de las urnas. → Se abrieron las urnas.", "why": "كل اسم مشتق بيتحول لفعل، والجملة بتقصر وتوضح من غير ما تفقد رسميتها." },
+  { "task": "حوّل الفقرتين دول لأسلوب رسمي مناسب لتقرير.", "hint": "استخدم se + فعل، أو الأسماء الرسمية (el cierre، el aumento)، وأفعال مثل efectuar / proceder a.", "code": "1) Cerramos dos sucursales y subimos los precios.\n→ Se procedió al cierre de dos sucursales y se efectuó un aumento de precios.\n2) Analizamos los datos y decidimos cambiar el plan.\n→ Se llevó a cabo el análisis de los datos, tras lo cual se adoptó la decisión de modificar el plan.", "why": "الأسلوب الرسمي مش كلام متكلف: هو اختيار بين الفعل والاسم حسب الجمهور والغرض." }
+ ]
+},
+{
+ "id": "c2-matices",
+ "level": "C2",
+ "skill": "core",
+ "nav": "الفروق الدقيقة والتلطيف",
+ "title": "الفروق الدقيقة: التصغير، السخرية، والتلطيف",
+ "subtitle": "diminutivos، ironía، وhedges — إزاي تقول الحاجة من غير ما تقولها صريحة",
+ "blocks": [
+  { "type": "p", "text": "في C2 الكلمة الصح مش كفاية: لازم كمان تحدد موقفك منها. الإسباني بيعمل ده بالتصغير (diminutivo)، وبالتلطيف (atenuación)، وبالسخرية اللي بتفهم من السياق مش من الكلمات." },
+  { "type": "h", "text": "التصغير: مش تصغير حقيقي" },
+  { "type": "table", "head": ["الصيغة", "الوظيفة", "مثال"], "rows": [
+   ["-ito / -ita", "تلطيف أو حنية", "Espérame un momentito. = استنيني لحظة صغيرة"],
+   ["-illo / -illa", "تقليل أو تحقير خفيف", "Fue una cosilla sin importancia."],
+   ["-ico (مناطق)", "تلطيف محلي", "Un ratito، في كوبا وكولومبيا بشكل خاص"],
+   ["-azo", "تكبير أو ضربة", "Fue un golazo. = هدف جامد — un portazo = ضربة باب"]
+  ]},
+  { "type": "h", "text": "التلطيف (atenuación)" },
+  { "type": "ex", "items": [
+   ["En cierto modo, tienes razón.", "بمعنى ما، إنت صح"],
+   ["Hasta cierto punto, estoy de acuerdo.", "لحد درجة، أنا موافق"],
+   ["Digamos que la situación es complicada.", "خلينا نقول إن الموقف معقد"],
+   ["No es que sea malo, pero…", "مش إنه وحش، بس…"],
+   ["Me parece que no es del todo correcto.", "أظن إنه مش صح تمامًا"],
+   ["Quizá deberías revisarlo otra vez.", "ممكن تراجعه تاني (نصيحة ملطفة)"]
+  ]},
+  { "type": "h", "text": "السخرية (ironía)" },
+  { "type": "ex", "items": [
+   ["¡Qué puntualidad la tuya! (وصل متأخر ساعة)", "سخرية: إنت بالظبط عكس كده"],
+   ["¡Vaya idea genial! (الفكرة فشلت)", "سخرية على فكرة سيئة"],
+   ["Sí, seguro… (بشك)", "أيوه طبعًا… (مش مقتنع)"],
+   ["No es que seas el mejor cocinero del mundo, pero…", "سخرية ناعمة قبل النقد"],
+   ["Con lo bien que te salió todo… (وكل حاجة فشلت)", "سخرية على فشل واضح"]
+  ]},
+  { "type": "h", "text": "الفرق بين التلطيف والمجاملة الكاذبة" },
+  { "type": "p", "text": "التلطيف بيقول الحقيقة بدرجة أقل حدة، والمجاملة الكاذبة بتخفيها. في العمل، التلطيف مقبول ومطلوب: `Me parece que hay un pequeño error en la cifra` أفضل من `La cifra está mal`. لكن لو القرار مبني على الرقم، لازم تقول إن الرقم غلط صريح." },
+  { "type": "note", "text": "خد بالك من التصغير مع الأرقام والوقت: `ahorita` في المكسيك معناها دلوقتي، وفي إسبانيا معناها بعد شوية — والفرق ده بيسبب سوء فهم حقيقي. وكذلك `luego` قد تعني بعد قليل أو بعد ساعة حسب البلد." }
+ ],
+ "quiz": [
+  { "q": "«Espérame un momentito» — وظيفة التصغير هنا؟", "options": [{ "text": "تحقير" }, { "text": "تلطيف" }, { "text": "تكبير" }, { "text": "سخرية" }], "answer": 1, "explain": "التصغير هنا بيلطف الطلب، مش بيصغر الوقت حرفيًا." },
+  { "q": "«Hasta cierto punto, estoy de acuerdo» معناها؟", "options": [{ "text": "موافق تمامًا" }, { "text": "موافق لحد درجة" }, { "text": "مش موافق خالص" }, { "text": "مش مهتم" }], "answer": 1, "explain": "ده تلطيف: موافقة جزئية من غير رفض صريح." },
+  { "q": "«¡Qué puntualidad la tuya!» قالها لواحد وصل متأخر — المقصود؟", "options": [{ "text": "مدح حقيقي" }, { "text": "سخرية" }, { "text": "سؤال" }, { "text": "تحية" }], "answer": 1, "explain": "السخرية بتيجي من التعارض بين الكلام والموقف." },
+  { "q": "أنهي تعبير تلطيف قبل نقد؟", "options": [{ "text": "Estás equivocado." }, { "text": "No es que seas malo, pero…" }, { "text": "Eso es un desastre." }, { "text": "No tienes ni idea." }], "answer": 1, "explain": "الصيغة دي بتمهد للنقد وتخفف وقعه." },
+  { "q": "«Me parece que hay un pequeño error en la cifra» أفضل من إيه في سياق عمل؟", "options": [{ "text": "La cifra está mal." }, { "text": "La cifra es correcta." }, { "text": "No hay cifra." }, { "text": "La cifra es perfecta." }], "answer": 0, "explain": "التلطيف بيقول نفس المعنى بنبرة أقل مواجهة، وهو المطلوب في الشغل." },
+  { "q": "«ahorita» في المكسيك مقابل إسبانيا؟", "options": [{ "text": "نفس المعنى بالظبط" }, { "text": "المكسيك: دلوقتي — إسبانيا: بعد شوية" }, { "text": "المكسيك: بعد شوية — إسبانيا: دلوقتي" }, { "text": "مش مستخدمة في إسبانيا" }], "answer": 1, "explain": "الاختلاف الإقليمي حقيقي وبيسبب سوء فهم في المواعيد." }
+ ],
+ "exercises": [
+  { "task": "لطّف الجمل دي لتناسب اجتماع عمل، من غير ما تفقد المعنى.", "hint": "استخدم me parece que، en cierto modo، quizá، أو تصغير خفيف.", "code": "1) Tu informe está mal. → Me parece que el informe necesita otra revisión.\n2) Llegaste tarde otra vez. → Quizá podríamos revisar los horarios; hoy llegaste un poco tarde otra vez.\n3) Esta idea no sirve. → En cierto modo, la idea tiene puntos débiles que convendría revisar.\n4) El presupuesto es un desastre. → El presupuesto tiene algunas cifras que no cuadran.", "why": "التلطيف مش مجاملة: بيحافظ على المعلومة ويقلل المواجهة، وده المطلوب في سياق العمل." },
+  { "task": "اشرح المعنى الحقيقي للجمل الساخرة دي في سطر.", "hint": "دوّر على التعارض بين الكلام والموقف.", "code": "1) ¡Vaya idea genial! (والفكرة فشلت) → الفكرة كانت سيئة.\n2) Con lo bien que te salió todo… → كل حاجة فشلت.\n3) Sí, seguro que lo hizo a propósito. → مش مقتنع إنه عملها بقصد (سخرية).\n4) No es que seas el mejor cocinero del mundo, pero… → مقدمة سخرية قبل نقد الطبخ.", "why": "السخرية في الإسباني بتفهم من النبرة والسياق؛ في الكتابة الرسمية بتتحول لسوء فهم." }
+ ]
+},
+{
  "id": "c2-listen",
  "level": "C2",
  "skill": "listening",
