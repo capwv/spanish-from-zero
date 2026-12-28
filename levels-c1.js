@@ -2,6 +2,159 @@ var CURRICULUM = window.CURRICULUM || [];
 window.CURRICULUM = CURRICULUM;
 CURRICULUM.push(
 {
+ "id": "c1-subj-plusc",
+ "level": "C1",
+ "skill": "core",
+ "nav": "الافتراض الماضي: si hubiera",
+ "title": "Pluscuamperfecto de subjuntivo والافتراض الماضي",
+ "subtitle": "si hubiera sabido، habría venido — الكلام عن اللي فات واللي كان ممكن",
+ "blocks": [
+  { "type": "p", "text": "في C1 بتبدأ تحكي عن الماضي بافتراض: «لو كنت عرفت، كنت عملت». ده بيحتاج زمنين مع بعض — pluscuamperfecto de subjuntivo في الشق اللي بعد si، وcondicional compuesto في الشق التاني. التركيبة دي هي النوع التالت من الجمل الشرطية." },
+  { "type": "h", "text": "التكوين" },
+  { "type": "list", "items": [
+   "`haber` في imperfecto de subjuntivo + participio: hubiera / hubieras / hubiera / hubiéramos / hubierais / hubieran + hablado, comido, vivido",
+   "فيه شكل تاني بنفس المعنى: hubiese, hubieses, hubiese… — الاختيار أسلوبي",
+   "condicional compuesto = habría / habrías / habría / habríamos / habríais / habrían + participio",
+   "الشواذ في الـ participio زي ما هي: hecho, dicho, visto, escrito, puesto, vuelto, abierto, roto, muerto"
+  ]},
+  { "type": "h", "text": "الأنواع التلاتة للجمل الشرطية" },
+  { "type": "table", "head": ["النوع", "التركيبة", "مثال"], "rows": [
+   ["الأول (واقعي)", "si + presente → presente / futuro / imperativo", "Si llueve, nos quedamos en casa."],
+   ["التاني (غير واقعي الآن)", "si + imperfecto de subjuntivo → condicional simple", "Si tuviera dinero, viajaría más."],
+   ["التالت (مستحيل في الماضي)", "si + pluscuamperfecto de subjuntivo → condicional compuesto", "Si hubiera sabido, habría venido antes."]
+  ]},
+  { "type": "h", "text": "استخدامات تانية لنفس الزمن" },
+  { "type": "ex", "items": [
+   ["الندم: Ojalá hubiera estudiado más.", "يا ريت كنت ذاكرت أكتر"],
+   ["المقارنة الخيالية في الماضي: Habló como si hubiera estado allí.", "اتكلم كأنه كان هناك (وهو ماكانش)"],
+   ["الشك في الماضي: No creo que hubiera otra solución.", "مش أظن كان فيه حل تاني"],
+   ["بعد أفعال الرأي في الماضي: Me extrañó que no hubiera llamado.", "استغربت إنه ما اتصلش"]
+  ]},
+  { "type": "h", "text": "الشرط المختلط" },
+  { "type": "p", "text": "ممكن تخلط: شرط في الماضي ونتيجة في الحاضر. `Si hubiera aceptado el trabajo, ahora viviría en Madrid.` = لو كنت قبلت الشغل، كنت دلوقتي عايش في مدريد. الشق الأول ماضي (hubiera)، والتاني حاضر (condicional simple)." },
+  { "type": "note", "text": "غلطة شائعة: «Si habría sabido» غلط. بعد si في النوع التالت ممنوع habría؛ الصح `Si hubiera sabido`. وتانية: متستخدمش imperfecto de subjuntivo مع نتيجة ماضية: `Si hubiera sabido, habría venido` مش `viniera`." }
+ ],
+ "quiz": [
+  { "q": "«Si ___ (saber) la verdad, habría actuado distinto.»", "options": [{ "text": "sabría" }, { "text": "hubiera sabido" }, { "text": "supiera" }, { "text": "habría sabido" }], "answer": 1, "explain": "النوع التالت: si + pluscuamperfecto de subjuntivo (hubiera sabido) + condicional compuesto." },
+  { "q": "«Si hubiera estudiado, ___ (aprobar) el examen.»", "options": [{ "text": "aprobaba" }, { "text": "hubiera aprobado" }, { "text": "habría aprobado" }, { "text": "aprobaría" }], "answer": 2, "explain": "النتيجة في الماضي بـ condicional compuesto: habría aprobado." },
+  { "q": "«Ojalá ___ (venir) antes.» — ندم على الماضي", "options": [{ "text": "vengas" }, { "text": "vinieras" }, { "text": "hubieras venido" }, { "text": "vendrías" }], "answer": 2, "explain": "الندم على اللي فات = ojalá + pluscuamperfecto de subjuntivo." },
+  { "q": "«Habló como si ___ (estar) allí.»", "options": [{ "text": "estaba" }, { "text": "estuviera" }, { "text": "hubiera estado" }, { "text": "estaría" }], "answer": 2, "explain": "المقارنة عن موقف ماضي غير حقيقي: como si + pluscuamperfecto de subjuntivo." },
+  { "q": "أنهي جملة غلط؟", "options": [{ "text": "Si hubiera sabido, habría venido." }, { "text": "Si habría sabido, habría venido." }, { "text": "Ojalá hubiera llegado antes." }, { "text": "Si hubiera aceptado, ahora viviría en Madrid." }], "answer": 1, "explain": "بعد si ممنوع habría؛ الصح Si hubiera sabido." },
+  { "q": "«Si hubiera aceptado el trabajo, ahora ___ (vivir) en Madrid.»", "options": [{ "text": "viviera" }, { "text": "viviría" }, { "text": "habría vivido" }, { "text": "vivo" }], "answer": 1, "explain": "شرط مختلط: شرط في الماضي ونتيجة في الحاضر → condicional simple." }
+ ],
+ "exercises": [
+  { "task": "أكمل الجمل بالنوع التالت من الشرط.", "hint": "si + hubiera/hubiese + participio، والنتيجة habría + participio.", "code": "1) Si (yo, tener) ___ más tiempo, (terminar) ___ el proyecto.\n→ Si hubiera tenido más tiempo, habría terminado el proyecto.\n2) Si (ellos, decirlo) ___ antes, (poder) ___ ayudarlos.\n→ Si lo hubieran dicho antes, habríamos podido ayudarlos.\n3) Si (tú, no, salir) ___ tan tarde, (llegar) ___ a tiempo.\n→ Si no hubieras salido tan tarde, habrías llegado a tiempo.", "why": "التركيبة ثابتة في النوع التالت، وأي خلط بين hubiera وhabría بيكسر الجملة." },
+  { "task": "اكتب موقف واحد من حياتك بصيغة الندم (ojalá hubiera) وموقف تاني بصيغة الشرط التالت.", "hint": "استخدم ojalá hubiera + participio للندم، وsi hubiera + habría للشرط.", "code": "1) Ojalá hubiera empezado a estudiar alemán antes.\n2) Si hubiera empezado antes, ahora hablaría tres idiomas.\n(الأولى ندم، والتانية شرط مختلط: شرط ماضي ونتيجة حاضرة)", "why": "الفرق بين الجملتين هو اللي بيميز مستخدم C1: نفس الفكرة بصيغة الندم وبصيغة الشرط المختلط." }
+ ]
+},
+{
+ "id": "c1-pasiva",
+ "level": "C1",
+ "skill": "core",
+ "nav": "المبني للمجهول",
+ "title": "المبني للمجهول: ser، وse، وإمتى الإسباني يفضّل المبني للمعلوم",
+ "subtitle": "fue construida، se venden pisos، está cerrada — والفرق بينهم",
+ "blocks": [
+  { "type": "p", "text": "الإسباني عنده طريقتين للمجهول: ser + participio (رسمي، خصوصًا في الكتابة) وse + فعل (شائع جدًا في الكلام والإعلانات). والفخ التالت هو estar + participio، اللي مش مجهول أصلًا لكن حالة." },
+  { "type": "h", "text": "المجهول بـ ser" },
+  { "type": "list", "items": [
+   "التركيبة: ser + participio، والـ participio بيتطابق مع المفعول (الفاعل النحوي) في الجنس والعدد",
+   "La casa fue construida en 1990. — Los libros fueron escritos por Cervantes.",
+   "الفاعل الحقيقي بيجي بـ por: La novela fue escrita por García Márquez.",
+   "الأزمنة بتتغير على ser: es construida / fue construida / era construida / ha sido construida / será construida / sería construida"
+  ]},
+  { "type": "h", "text": "المجهول بـ se (pasiva refleja)" },
+  { "type": "ex", "items": [
+   ["Se venden pisos.", "شقق للبيع (إعلان)"],
+   ["Aquí se habla español.", "هنا يتكلموا إسباني"],
+   ["Se firmó el contrato ayer.", "العقد اتوقّع امبارح"],
+   ["Se han perdido las llaves.", "المفاتيح ضاعت"],
+   ["No se permite fumar.", "التدخين ممنوع"]
+  ]},
+  { "type": "h", "text": "التلاتة جنب بعض: مجهول، se، وحالة" },
+  { "type": "table", "head": ["الجملة", "المعنى", "النوع"], "rows": [
+   ["La puerta fue cerrada por el portero.", "الباب اتقفل بواسطة البواب", "مجهول بـ ser: حدث"],
+   ["Se cerró la puerta.", "الباب اتقفل", "مجهول بـ se: حدث، من غير فاعل"],
+   ["La puerta está cerrada.", "الباب مقفول", "حالة بـ estar، مش حدث"]
+  ]},
+  { "type": "h", "text": "إمتى الإسباني يفضل المعلوم" },
+  { "type": "p", "text": "في الكلام اليومي المجهول بـ ser نادر وبيبان مترجم من الإنجليزي. لو الفاعل معروف، قوله: `El gobierno aprobó la ley` أحسن من `La ley fue aprobada por el gobierno`. والمجهول بـ se هو الحل الوسط اللي بيلغي الفاعل من غير ما يبقى تقيل." },
+  { "type": "note", "text": "خد بالك من اتفاق الـ participio: `Las cartas fueron enviadas` (جمع مؤنث) مش enviado. ولو الفاعل النحوي جمع مختلط، الـ participio بياخد المذكر الجمع: `Los documentos y las cartas fueron enviados`." }
+ ],
+ "quiz": [
+  { "q": "«La casa ___ construida en 1990.»", "options": [{ "text": "fue" }, { "text": "está" }, { "text": "se" }, { "text": "era" }], "answer": 0, "explain": "حدث ماضي في سياق رسمي: fue construida. está معناها حالة." },
+  { "q": "«Las cartas ___ enviadas ayer.» — التطابق الصح", "options": [{ "text": "fue" }, { "text": "fueron" }, { "text": "fue enviado" }, { "text": "fueron enviado" }], "answer": 1, "explain": "الفاعل جمع مؤنث → fueron + enviadas؛ الفعل والـ participio بيتطابقوا." },
+  { "q": "«Se venden pisos» نوعها إيه؟", "options": [{ "text": "مجهول بـ ser" }, { "text": "مجهول بـ se" }, { "text": "حالة بـ estar" }, { "text": "أمر" }], "answer": 1, "explain": "pasiva refleja: se + فعل + فاعل نحوي (pisos)، شائعة في الإعلانات." },
+  { "q": "«La puerta está cerrada» معناها؟", "options": [{ "text": "الباب اتقفل امبارح" }, { "text": "الباب مقفول (حالة دلوقتي)" }, { "text": "الباب هيتقفل" }, { "text": "الباب بيتقفل كل يوم" }], "answer": 1, "explain": "estar + participio = حالة، مش حدث. الحدث: fue cerrada أو se cerró." },
+  { "q": "أنهي جملة أطبيع في الكلام اليومي؟", "options": [{ "text": "La ley fue aprobada por el gobierno." }, { "text": "El gobierno aprobó la ley." }, { "text": "Fue aprobada la ley por gobierno." }, { "text": "Se fue aprobada la ley." }], "answer": 1, "explain": "لما الفاعل معروف، الإسباني بيفضّل المعلوم؛ المجهول بـ ser تقيل في الكلام." },
+  { "q": "«No se permite fumar» معناها؟", "options": [{ "text": "مش مسموح تدخن" }, { "text": "مفيش حد بيدخن" }, { "text": "التدخين مسموح" }, { "text": "هو مدخن" }], "answer": 0, "explain": "se + فعل في النفي = منع عام؛ الترجمة الحرفية: لا يُسمح." }
+ ],
+ "exercises": [
+  { "task": "حوّل الجمل دي لمجهول بـ ser مع مراعاة التطابق.", "hint": "ser في الزمن المناسب + participio متطابق مع المفعول + por للفاعل.", "code": "1) Cervantes escribió el Quijote. → El Quijote fue escrito por Cervantes.\n2) La empresa construyó dos puentes. → Dos puentes fueron construidos por la empresa.\n3) El comité aprobó las propuestas. → Las propuestas fueron aprobadas por el comité.\n4) Los alumnos organizaron la exposición. → La exposición fue organizada por los alumnos.", "why": "الـ participio بيتطابق مع الفاعل النحوي (المفعول الأصلي)، ومش مع الفاعل الحقيقي." },
+  { "task": "اختار بين ser + participio، se + فعل، وestar + participio لكل جملة، واشرح ليه.", "hint": "حدث مع فاعل معروف؟ حدث من غير فاعل؟ ولا حالة؟", "code": "1) El informe ___ (escribir) por la directora la semana pasada. → fue escrito (حدث، فاعل معروف)\n2) ___ (vender) coches usados en esa tienda. → Se venden (إعلان، مجهول بـ se)\n3) La ventana ___ (abrir) ahora mismo. → está abierta (حالة دلوقتي)\n4) ___ (prohibir) la entrada a menores. → Se prohíbe (منع عام)", "why": "الاختيار بيعتمد على المعنى: حدث، منع/إعلان، ولا وصف حالة." }
+ ]
+},
+{
+ "id": "c1-discurso",
+ "level": "C1",
+ "skill": "core",
+ "nav": "الكلام المنقول",
+ "title": "الكلام المنقول: estilo indirecto",
+ "subtitle": "dijo que…، preguntó si…، me pidió que… — وتحويل الأزمنة والضمائر",
+ "blocks": [
+  { "type": "p", "text": "لما تنقل كلام حد، بتتحرك تلات حاجات في نفس الوقت: الزمن بيرجع خطوة، والضمائر بتتغير، وظروف الزمان والمكان بتتبدل. لو غيّرت واحدة ونسيت التانية، الجملة بتبان مترجمة حرفيًا." },
+  { "type": "h", "text": "رجوع الزمن (backshift)" },
+  { "type": "table", "head": ["الكلام الأصلي", "في النقل"], "rows": [
+   ["presente: «Trabajo aquí.»", "imperfecto: Dijo que trabajaba allí."],
+   ["pretérito: «Llegué tarde.»", "pluscuamperfecto: Dijo que había llegado tarde."],
+   ["futuro: «Vendré mañana.»", "condicional: Dijo que vendría al día siguiente."],
+   ["pretérito perfecto: «He terminado.»", "pluscuamperfecto: Dijo que había terminado."],
+   ["imperativo: «Ven.»", "imperfecto de subjuntivo: Me dijo que fuera."]
+  ]},
+  { "type": "h", "text": "الضمائر وظروف الزمان والمكان" },
+  { "type": "table", "head": ["الأصلي", "في النقل"], "rows": [
+   ["yo / mi", "él, ella / su"],
+   ["hoy", "ese día"],
+   ["mañana", "al día siguiente"],
+   ["ayer", "el día anterior"],
+   ["ahora", "entonces"],
+   ["aquí", "allí"],
+   ["este / esta", "ese / esa"]
+  ]},
+  { "type": "h", "text": "أفعال النقل" },
+  { "type": "ex", "items": [
+   ["afirmar / asegurar", "يؤكد"],
+   ["explicar / comentar / señalar", "يشرح / يعلّق / يشير"],
+   ["advertir", "يحذّر"],
+   ["añadir", "يضيف"],
+   ["preguntar (si / qué / dónde…)", "يسأل"],
+   ["pedir / rogar que + subjuntivo", "يطلب من"],
+   ["aconsejar / sugerir que + subjuntivo", "ينصح / يقترح"],
+   ["ordenar que + subjuntivo", "يأمر بـ"]
+  ]},
+  { "type": "h", "text": "أمثلة كاملة" },
+  { "type": "ex", "items": [
+   ["«¿Dónde vives?» → Me preguntó dónde vivía.", "سألني إنت ساكن فين (من غير علامة استفهام)"],
+   ["«Estudia más.» → Me aconsejó que estudiara más.", "نصحني أذاكر أكتر"],
+   ["«No puedo venir hoy.» → Dijo que no podía venir ese día.", "قال إنه ما يقدرش ييجي النهاردة"],
+   ["«Llámame cuando llegues.» → Me pidió que lo llamara cuando llegara.", "طلب مني أتصل بيه لما أوصل"]
+  ]},
+  { "type": "note", "text": "لو فعل النقل في المضارع، الزمن ما بيرجعش: `Dice que trabaja aquí` (مش trabajaba). ورجوع الزمن بيحصل لما فعل النقل في الماضي. كمان في الأسئلة المنقولة مفيش علامة استفهام ولا تغيير في ترتيب الكلمات." }
+ ],
+ "quiz": [
+  { "q": "«Vendré mañana» → Dijo que ___ al día siguiente.", "options": [{ "text": "vendría" }, { "text": "vendrá" }, { "text": "viniera" }, { "text": "había venido" }], "answer": 0, "explain": "المستقبل بيرجع لـ condicional: vendría. وmañana بتبقى al día siguiente." },
+  { "q": "«He terminado el informe» → Dijo que ___ el informe.", "options": [{ "text": "ha terminado" }, { "text": "había terminado" }, { "text": "terminaría" }, { "text": "termine" }], "answer": 1, "explain": "pretérito perfecto → pluscuamperfecto: había terminado." },
+  { "q": "«¿Dónde vives?» → Me preguntó ___.", "options": [{ "text": "¿dónde vives?" }, { "text": "dónde vivía" }, { "text": "que dónde vivía" }, { "text": "dónde viviría" }], "answer": 1, "explain": "السؤال المنقول بلا علامات استفهام، والزمن بيرجع: dónde vivía." },
+  { "q": "«Ven a mi casa» → Me dijo que ___ a su casa.", "options": [{ "text": "ven" }, { "text": "viniera" }, { "text": "vendría" }, { "text": "venga" }], "answer": 1, "explain": "الأمر بيتحول لـ imperfecto de subjuntivo، والضمير mi → su." },
+  { "q": "«Trabajo aquí» → Dijo que ___ allí.", "options": [{ "text": "trabajo" }, { "text": "trabajaba" }, { "text": "trabajaría" }, { "text": "había trabajado" }], "answer": 1, "explain": "presente → imperfecto، وaquí → allí." },
+  { "q": "إمتى الزمن ما بيرجعش خطوة؟", "options": [{ "text": "لما فعل النقل في المضارع" }, { "text": "لما فعل النقل في الماضي" }, { "text": "لما الجملة سؤال" }, { "text": "دايمًا بيرجع" }], "answer": 0, "explain": "لو فعل النقل مضارع (Dice que…)، الزمن بيفضل زي ما هو." }
+ ],
+ "exercises": [
+  { "task": "حوّل الكلام المباشر لكلام منقول، وغيّر الزمن والضمائر والظروف.", "hint": "ابدأ بفعل نقل مناسب (dijo / preguntó / pidió) وبعدين حرّك الزمن خطوة لورا.", "code": "1) «Estoy cansado hoy.» → Dijo que estaba cansado ese día.\n2) «Terminaré el proyecto la semana que viene.» → Dijo que terminaría el proyecto la semana siguiente.\n3) «¿Puedes ayudarme?» → Me preguntó si podía ayudarlo.\n4) «No salgas tan tarde.» → Me aconsejó que no saliera tan tarde.\n5) «Llegué a las ocho.» → Dijo que había llegado a las ocho.", "why": "كل جملة بتحتاج تلات تحويلات مع بعض: زمن، ضمير، وظرف." },
+  { "task": "خد الكلام المنقول ده وارجعه لكلام مباشر (العكس).", "hint": "رجّع الزمن خطوة لقدام، والضمائر لأصحابها.", "code": "1) Me explicó que no había podido llamarme porque había estado enfermo.\n→ «No he podido llamarte porque he estado enfermo.»\n2) Me preguntó si iba a la reunión del día siguiente.\n→ «¿Vas a la reunión de mañana?»\n3) Nos pidió que no hiciéramos ruido.\n→ «No hagáis ruido.»", "why": "العكس بيوري إن التحويل مش شكلي: نفس المعلومة بترجع لزمنها الأصلي." }
+ ]
+},
+{
  "id": "c1-listen",
  "level": "C1",
  "skill": "listening",
