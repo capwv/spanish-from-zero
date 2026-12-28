@@ -20,7 +20,7 @@
     '.lvl-row{display:flex;flex-wrap:wrap;gap:10px}.lvl-b{padding:10px 16px;border-radius:10px;border:1px solid #334968;background:#17253d;color:#cbd5e1;font:700 14px Cairo,sans-serif;cursor:pointer;text-decoration:none}' +
     '.lvl-b.p{background:linear-gradient(135deg,#2563eb,#7c5cff);border-color:#60a5fa;color:#fff}.lvl-hint{color:#9aa7c2;font-size:.85rem;margin:8px 0}');
   document.head.appendChild(css);
-  var fab = el('button', { id: 'lvl-fab', type: 'button' }, '🎓 شهادة إتمام الكورس جاهزة');
+  var fab = el('button', { id: 'lvl-fab', type: 'button' }, '🎓 شهادة إتمام المرحلة جاهزة');
   var ov = el('div', { id: 'lvl-ov', role: 'dialog', 'aria-modal': 'true', 'aria-label': 'Course completion certificate' });
   ov.innerHTML = '<div id="lvl-box"><h3 id="lvl-title">🎓 مبروك! خلصت المرحلة</h3>' +
     '<label for="lvl-name">اكتب اسمك زي ما تحب يظهر على الشهادة</label><input id="lvl-name" maxlength="40" autocomplete="name" placeholder="Your name / اسمك">' +
