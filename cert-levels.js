@@ -115,8 +115,9 @@
   }
 
   var NOTICE_KEY = 'iua-cert-notice:' + location.pathname;
-  var noticeTimer = null;
+  var noticeTimer = null, noticeShownFor = null;
   function notice(code) {
+    if (noticeShownFor === code) return;
     var seen = null; try { seen = localStorage.getItem(NOTICE_KEY); } catch (e) {}
     if (seen === code) { fab.style.display = 'none'; return; }
     try { localStorage.setItem(NOTICE_KEY, code); } catch (e) {}
@@ -124,11 +125,12 @@
     var x = document.createElement('span');
     x.className = 'lvl-fab-x'; x.textContent = '\u00d7';
     x.style.cssText = 'margin-inline-start:10px;font-weight:900;font-size:15px;line-height:1;opacity:.75';
-    x.onclick = function (ev) { ev.stopPropagation(); ev.preventDefault(); fab.style.display = 'none'; if (noticeTimer) clearTimeout(noticeTimer); };
+    x.onclick = function (ev) { ev.stopPropagation(); ev.preventDefault(); fab.style.display = 'none'; noticeShownFor = null; if (noticeTimer) clearTimeout(noticeTimer); };
     fab.appendChild(x);
     fab.style.display = 'flex';
+    noticeShownFor = code;
     if (noticeTimer) clearTimeout(noticeTimer);
-    noticeTimer = setTimeout(function () { fab.style.display = 'none'; }, 6000);
+    noticeTimer = setTimeout(function () { fab.style.display = 'none'; noticeShownFor = null; }, 6000);
   }
   function check() {
     var st = window.IUA_LEVELS_STATE; if (!st) return;
