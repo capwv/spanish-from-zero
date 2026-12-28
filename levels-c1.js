@@ -325,7 +325,7 @@ CURRICULUM.push(
    { "who": "Profesor", "en": "La IA ha revolucionado múltiples sectores, desde la medicina hasta la educación.", "ar": "الذكاء الاصطناعي غير مجالات كتير، من الطب للتعليم." },
    { "who": "Profesor", "en": "Los algoritmos de aprendizaje automático permiten a las máquinas aprender de los datos.", "ar": "خوارزميات التعلم الآلي بتخلي الأجهزة تتعلم من البيانات." },
    { "who": "Profesor", "en": "Sin embargo, plantea desafíos éticos significativos que debemos abordar.", "ar": "بس في نفس الوقت بيطرح تحديات أخلاقية كبيرة لازم نواجهها." },
-   { "who": "Profesor", "en": "La privacidad de los datos es una preocupación creciente en la era digital.", "ar": "خصوصية البيانات بقت قلق متزايد في العصر الرقمي." },
+   { "who": "Profesor", "en": "La privacidad de los datos es una preocupación creciente en la era digital.", "ar": "خصوصية البيانات بقت مصدر قلق متزايد في العصر الرقمي." },
    { "who": "Profesor", "en": "Es fundamental establecer marcos regulatorios adecuados para su desarrollo.", "ar": "من المهم إننا نضع أطر تنظيمية مناسبة لتطويره." },
    { "who": "Profesor", "en": "La colaboración entre tecnólogos, éticos y legisladores es esencial.", "ar": "التعاون بين التكنولوجيين والأخلاقيين والمشرعين ضروري." },
    { "who": "Profesor", "en": "Debemos garantizar que la IA beneficie a toda la humanidad.", "ar": "لازم نضمن إن الذكاء الاصطناعي يفيد البشرية كلها." },
@@ -350,7 +350,7 @@ CURRICULUM.push(
   { "q": "الذكاء الاصطناعي غير مجالات إيه؟", "options": [{ "text": "الرياضة والفن" }, { "text": "الطب والتعليم" }, { "text": "السياسة والاقتصاد" }, { "text": "الدين والفلسفة" }], "answer": 1, "explain": "desde la medicina hasta la educación = من الطب للتعليم." },
   { "q": "خوارزميات التعلم الآلي بتخلي الأجهزة تعمل إيه؟", "options": [{ "text": "تتكلم" }, { "text": "تتعلم من البيانات" }, { "text": "تمشي" }, { "text": "تطير" }], "answer": 1, "explain": "aprender de los datos = تتعلم من البيانات." },
   { "q": "الذكاء الاصطناعي بيطرح تحديات إيه؟", "options": [{ "text": "تقنية" }, { "text": "أخلاقية" }, { "text": "اقتصادية" }, { "text": "سياسية" }], "answer": 1, "explain": "desafíos éticos = تحديات أخلاقية." },
-  { "q": "إيه اللي بقت قلق متزايد في العصر الرقمي؟", "options": [{ "text": "الأمان" }, { "text": "الخصوصية" }, { "text": "السرعة" }, { "text": "التكلفة" }], "answer": 1, "explain": "privacidad de los datos = خصوصية البيانات." },
+  { "q": "إيه اللي بقى مصدر قلق متزايد في العصر الرقمي؟", "options": [{ "text": "الأمان" }, { "text": "الخصوصية" }, { "text": "السرعة" }, { "text": "التكلفة" }], "answer": 1, "explain": "privacidad de los datos = خصوصية البيانات." },
   { "q": "المحاضر بيقترح إيه لتطوير الذكاء الاصطناعي؟", "options": [{ "text": "التطوير السريع" }, { "text": "الاستخدام المسؤول" }, { "text": "التجاهل" }, { "text": "المنع" }], "answer": 1, "explain": "uso responsable = استخدام مسؤول." }
  ],
  "exercises": [
