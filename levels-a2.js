@@ -15,8 +15,8 @@ CURRICULUM.push(
    { "who": "Omar", "en": "Sí, una mesa para dos, a nombre de Omar.", "ar": "أيوه، ترابيزة لـ 2، باسم عمر." },
    { "who": "Camarero", "en": "Perfecto, síganme. Aquí está el menú.", "ar": "تمام، اتفضلوا. دي المنيو." },
    { "who": "Sara", "en": "Gracias. ¿Qué nos recomienda?", "ar": "شكراً. إيه اللي تنصحنا بيه؟" },
-   { "who": "Camarero", "en": "La paella está muy buena hoy.", "ar": "الباella النهاردة تحفة." },
-   { "who": "Omar", "en": "Para mí, la paella. ¿Y para ti, Sara?", "ar": "أنا هاخد الباella. وإنتي يا سارة؟" },
+   { "who": "Camarero", "en": "La paella está muy buena hoy.", "ar": "الباييا النهاردة تحفة." },
+   { "who": "Omar", "en": "Para mí, la paella. ¿Y para ti, Sara?", "ar": "أنا هاخد الباييا. وإنتي يا سارة؟" },
    { "who": "Sara", "en": "Yo quiero el salmón, por favor.", "ar": "أنا عايزة السلمون، لو سمحت." },
    { "who": "Camarero", "en": "¿Y para beber?", "ar": "وإيه اللي تشربوه؟" },
    { "who": "Omar", "en": "Dos cafés, por favor.", "ar": "2 قهوة، لو سمحت." },
@@ -28,7 +28,7 @@ CURRICULUM.push(
    ["la mesa", "الترابيزة"],
    ["el menú", "المنيو"],
    ["recomendar", "ينصح"],
-   ["la paella", "الباella (أكلة إسبانية)"],
+   ["la paella", "الباييا (أكلة إسبانية)"],
    ["el salmón", "السلمون"],
    ["beber", "يشرب"],
    ["¡Buen provecho!", "بالهنا والشفا!"]
@@ -37,8 +37,8 @@ CURRICULUM.push(
  ],
  "quiz": [
   { "q": "عمر حجز ترابيزة لكام؟", "options": [{ "text": "1" }, { "text": "2" }, { "text": "3" }, { "text": "4" }], "answer": 1, "explain": "una mesa para dos = ترابيزة لـ 2." },
-  { "q": "النادل بينصح بإيه؟", "options": [{ "text": "البيتزا" }, { "text": "الباella" }, { "text": "البرجر" }, { "text": "السلطة" }], "answer": 1, "explain": "La paella está muy buena = الباella تحفة." },
-  { "q": "سارة طلبت إيه؟", "options": [{ "text": "الباella" }, { "text": "السلمون" }, { "text": "الفراخ" }, { "text": "اللحم" }], "answer": 1, "explain": "Yo quiero el salmón = أنا عايزة السلمون." },
+  { "q": "النادل بينصح بإيه؟", "options": [{ "text": "البيتزا" }, { "text": "الباييا" }, { "text": "البرجر" }, { "text": "السلطة" }], "answer": 1, "explain": "La paella está muy buena = الباييا تحفة." },
+  { "q": "سارة طلبت إيه؟", "options": [{ "text": "الباييا" }, { "text": "السلمون" }, { "text": "الفراخ" }, { "text": "اللحم" }], "answer": 1, "explain": "Yo quiero el salmón = أنا عايزة السلمون." },
   { "q": "عمر وسارة هيشربوا إيه؟", "options": [{ "text": "شاي" }, { "text": "عصير" }, { "text": "قهوة" }, { "text": "مية" }], "answer": 2, "explain": "Dos cafés = 2 قهوة." },
   { "q": "`¡Buen provecho!` معناها؟", "options": [{ "text": "مع السلامة" }, { "text": "بالهنا والشفا" }, { "text": "شكراً" }, { "text": "عفواً" }], "answer": 1, "explain": "بتتقال قبل الأكل: بالهنا والشفا." },
   { "q": "`¿Y para beber?` معناها؟", "options": [{ "text": "وإيه اللي تاكلوه؟" }, { "text": "وإيه اللي تشربوه؟" }, { "text": "وإيه الحساب؟" }, { "text": "وإيه العنوان؟" }], "answer": 1, "explain": "beber = يشرب." }
