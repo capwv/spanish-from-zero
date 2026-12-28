@@ -278,5 +278,227 @@ CURRICULUM.push(
   { "task": "اكتب روتينك الصباحي في ٥ جمل بأفعال منعكسة.", "hint": "Me levanto... Me ducho... Me visto...", "code": "Me levanto a las siete. Me ducho. Me visto. Desayuno café con pan. Me voy a la universidad a las ocho.", "why": "الروتين الصباحي هو الطبيعة الحية للأفعال المنعكسة." },
   { "task": "اكتب ٤ جمل بـ gustar: حاجة بتحبها، حاجات بتحبها، حاجة مش بتحبها، وسؤال لصاحبك.", "hint": "Me gusta... / Me gustan... / No me gusta... / ¿Te gusta...?", "code": "Me gusta el café. Me gustan los libros. No me gusta el calor. ¿Te gusta el fútbol?", "why": "gusta/gustan لازم يطلعوا تلقائي من لسانك، والتدريب ده بيخليهم كده." }
  ]
+},
+{
+ "id": "es18",
+ "level": "A2",
+ "skill": "core",
+ "nav": "الماضي القريب: pretérito perfecto",
+ "title": "✅ he hablado: الماضي اللي لسه قريب",
+ "subtitle": "إيه اللي عملته النهارده أو الأسبوع ده",
+ "blocks": [
+  { "type": "p", "text": "في الإسباني فيه ماضي تاني غير الـ indefinido: `pretérito perfecto`. بتستخدمه للحاجة اللي حصلت في فترة لسه مفتوحة (النهارده، الأسبوع ده) أو لحاجة لسه ليها أثر دلوقتي. تركيبه سهل: `haber` + اسم المفعول." },
+  { "type": "h", "text": "التركيب: haber + participio" },
+  { "type": "table", "head": ["الضمير", "haber", "مثال"], "rows": [
+   ["yo", "he", "he hablado = اتكلمت"],
+   ["tú", "has", "has comido = أكلت"],
+   ["él/ella/usted", "ha", "ha vivido = عاش"],
+   ["nosotros", "hemos", "hemos trabajado = اشتغلنا"],
+   ["vosotros", "habéis", "habéis visto = شفتوا"],
+   ["ellos/ustedes", "han", "han llegado = وصلوا"]
+  ]},
+  { "type": "note", "text": "اسم المفعول (participio): أفعال -ar بتبقى -ado (hablado)، وأفعال -er/-ir بتبقى -ido (comido, vivido). والشواذ اللي لازم تحفظها: hecho (hacer)، dicho (decir)، visto (ver)، escrito (escribir)، puesto (poner)، vuelto (volver)، abierto (abrir)، roto (romper)." },
+  { "type": "h", "text": "إمتى تستخدمه؟" },
+  { "type": "list", "items": [
+   "مع `hoy` (النهارده): Hoy he trabajado mucho.",
+   "مع `esta semana / este mes / este año`: Esta semana hemos tenido dos reuniones.",
+   "مع `ya` (خلاص): Ya he enviado el correo.",
+   "مع `todavía no` (لسه): Todavía no he terminado.",
+   "مع `nunca` (أبدًا): Nunca he estado en Madrid.",
+   "مع `alguna vez` (في يوم من الأيام): ¿Has probado el koshari?",
+   "مع `últimamente` (مؤخرًا): Últimamente he dormido poco."
+  ]},
+  { "type": "ex", "items": [
+   ["Hoy he trabajado mucho.", "اشتغلت كتير النهارده."],
+   ["¿Has visto la película?", "شفت الفيلم؟"],
+   ["Todavía no he terminado el informe.", "لسه مخلصتش التقرير."],
+   ["Ya he enviado el correo.", "بعتت الإيميل خلاص."],
+   ["Esta semana hemos tenido dos reuniones.", "الأسبوع ده كان عندنا اجتماعين."],
+   ["Nunca he estado en España.", "عمري ما كنت في إسبانيا."],
+   ["¿Has comido ya? — Sí, he comido.", "أكلت خلاص؟ — أيوه، أكلت."]
+  ]},
+  { "type": "note", "text": "الفرق مع الـ indefinido: `Hoy he trabajado` (النهارده لسه مفتوح)، لكن `Ayer trabajé` (إمبارح مقفول، فبنستخدم indefinido). وفي إسبانيا الـ perfecto شائع جدًا، وفي أمريكا اللاتينية بيروحوا للـ indefinido أكتر: `Hoy trabajé`. الاتنين مفهومين، بس خليك ثابت على واحد." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Hoy ___ trabajado mucho.", "options": [{ "text": "he" }, { "text": "has" }, { "text": "ha" }, { "text": "hemos" }], "answer": 0, "explain": "yo + he: Hoy he trabajado." },
+  { "q": "أكمل: ¿___ visto la película?", "options": [{ "text": "Has" }, { "text": "He" }, { "text": "Han" }, { "text": "Hemos" }], "answer": 0, "explain": "tú + has: ¿Has visto...?" },
+  { "q": "إيه اسم المفعول من (hacer)؟", "options": [{ "text": "hacido" }, { "text": "hecho" }, { "text": "hacado" }, { "text": "hizo" }], "answer": 1, "explain": "hacer ← hecho (شاذ)." },
+  { "q": "أكمل: Todavía no ___ terminado.", "options": [{ "text": "he" }, { "text": "has" }, { "text": "hemos" }, { "text": "han" }], "answer": 0, "explain": "yo: Todavía no he terminado." },
+  { "q": "أنهي جملة صح؟", "options": [{ "text": "Ayer he trabajado mucho." }, { "text": "Ayer trabajé mucho." }, { "text": "Ayer he trabajé mucho." }, { "text": "Ayer trabajo mucho." }], "answer": 1, "explain": "ayer = فترة مقفولة ← indefinido: trabajé." },
+  { "q": "إيه معنى (Nunca he estado en España)؟", "options": [{ "text": "أنا في إسبانيا دلوقتي" }, { "text": "عمري ما كنت في إسبانيا" }, { "text": "هروح إسبانيا" }, { "text": "كنت في إسبانيا إمبارح" }], "answer": 1, "explain": "nunca + perfecto = عمري ما." }
+ ],
+ "exercises": [
+  { "task": "اكتب ٤ جمل عن النهارده والأسبوع ده بـ perfecto (حاجة عملتها، حاجة لسه، حاجة بعتها، وحاجة عمرك ما عملتها).", "hint": "hoy / esta semana / ya / todavía no / nunca.", "code": "Hoy he estudiado dos horas. Todavía no he desayunado. Ya he enviado el currículum. Nunca he viajado en avión.", "why": "الـ perfecto هو زمن الكلام اليومي عن اليوم والأسبوع." },
+  { "task": "صلّح الأغلاط: (1) Ayer he comido en casa. (2) Hoy comí tres veces. (3) Todavía no terminé.", "hint": "الفترة مقفولة ولا مفتوحة؟", "code": "Ayer comí en casa. · Hoy he comido tres veces. · Todavía no he terminado.", "why": "الاختيار بين perfecto وindefinido بيعتمد على الفترة، مش على الزمن نفسه." }
+ ]
+},
+{
+ "id": "es19",
+ "level": "A2",
+ "skill": "core",
+ "nav": "ser و estar",
+ "title": "⚖️ ser و estar: الفرق اللي بيغير المعنى",
+ "subtitle": "صفة ثابتة ولا حالة مؤقتة",
+ "blocks": [
+  { "type": "p", "text": "الفعلين معناهم (يكون)، لكن الاستخدام مختلف تمامًا. `ser` للحاجات الثابتة اللي بتعرّف الشخص أو الحاجة، و`estar` للحالة والمكان. والفرق مش تفصيلة: `Es aburrido` (هو ممل) مش `Está aburrido` (هو زهقان)." },
+  { "type": "h", "text": "التصريف" },
+  { "type": "table", "head": ["الضمير", "ser", "estar"], "rows": [
+   ["yo", "soy", "estoy"],
+   ["tú", "eres", "estás"],
+   ["él/ella/usted", "es", "está"],
+   ["nosotros", "somos", "estamos"],
+   ["vosotros", "sois", "estáis"],
+   ["ellos/ustedes", "son", "están"]
+  ]},
+  { "type": "h", "text": "إمتى ser" },
+  { "type": "list", "items": [
+   "الهوية والاسم: `Soy Ahmed.` / `Es mi jefe.`",
+   "الجنسية والأصل: `Somos egipcios.` / `Soy de Asiut.`",
+   "المهنة: `Es profesora.`",
+   "الصفة الثابتة (الشخصية أو الشكل الأساسي): `Es muy inteligente.`",
+   "الوقت والتاريخ: `Son las ocho.` / `Hoy es lunes.`",
+   "الملكية: `Es de mi hermano.`"
+  ]},
+  { "type": "h", "text": "إمتى estar" },
+  { "type": "list", "items": [
+   "المكان (فين الحاجة): `El libro está en la mesa.`",
+   "الحالة المؤقتة: `Estoy cansado.` / `Está enfermo.`",
+   "الحالة النفسية: `Estoy contento hoy.`",
+   "مع حروف زي `bien / mal / ocupado / libre`: `Estoy ocupado.`"
+  ]},
+  { "type": "ex", "items": [
+   ["Soy estudiante y soy de Asiut.", "أنا طالب ومن أسيوط. (هوية وأصل)"],
+   ["Estoy en la universidad.", "أنا في الجامعة. (مكان)"],
+   ["Mi madre es profesora.", "أمي مدرسة. (مهنة)"],
+   ["Mi madre está cansada hoy.", "أمي تعبانة النهارده. (حالة)"],
+   ["El café es caliente por naturaleza, pero ahora está frío.", "القهوة سخنة بطبيعتها، بس دلوقتي ساقعة."],
+   ["Es una persona muy tranquila, pero hoy está nervioso.", "هو شخص هادي جدًا، بس النهارده متوتر."]
+  ]},
+  { "type": "note", "text": "فيه صفات بتتغير معناها بالكامل: `ser listo` = ذكي، `estar listo` = جاهز. `ser aburrido` = ممل، `estar aburrido` = زهقان. `ser rico` = غني، `estar rico` = طعمه حلو. دي أشهر تلاتة وبتتسأل كتير." },
+  { "type": "note", "text": "المكان: `estar` هو الأساس. `ser` مع المكان بيستخدم في المناسبات بس (زي `La fiesta es en mi casa` = الحفلة في بيتي، لأنها مناسبة مش مكان ثابت)." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Yo ___ de Egipto.", "options": [{ "text": "estoy" }, { "text": "soy" }, { "text": "es" }, { "text": "está" }], "answer": 1, "explain": "الأصل والجنسية ← ser: soy de Egipto." },
+  { "q": "أكمل: El libro ___ en la mesa.", "options": [{ "text": "es" }, { "text": "está" }, { "text": "son" }, { "text": "soy" }], "answer": 1, "explain": "المكان ← estar: está en la mesa." },
+  { "q": "(هو زهقان) بالأسباني؟", "options": [{ "text": "Es aburrido." }, { "text": "Está aburrido." }, { "text": "Es aburriendo." }, { "text": "Está aburriendo." }], "answer": 1, "explain": "estar aburrido = زهقان. ser aburrido = ممل." },
+  { "q": "أكمل: Mi hermana ___ profesora.", "options": [{ "text": "está" }, { "text": "es" }, { "text": "están" }, { "text": "estoy" }], "answer": 1, "explain": "المهنة ← ser: es profesora." },
+  { "q": "أكمل: Hoy ___ muy cansado.", "options": [{ "text": "soy" }, { "text": "estoy" }, { "text": "es" }, { "text": "son" }], "answer": 1, "explain": "حالة مؤقتة ← estar: estoy cansado." },
+  { "q": "إيه معنى (estar listo)؟", "options": [{ "text": "ذكي" }, { "text": "جاهز" }, { "text": "ممل" }, { "text": "غني" }], "answer": 1, "explain": "estar listo = جاهز. ser listo = ذكي." }
+ ],
+ "exercises": [
+  { "task": "اختار ser ولا estar: (1) Yo ___ en casa. (2) Nosotros ___ amigos. (3) El examen ___ difícil hoy. (4) ¿Dónde ___ el banco?", "hint": "مكان ← estar، هوية ← ser، وحالة ← estar.", "code": "estoy · somos · está (حالة النهارده) · está", "why": "الاختيار بينهم هو أكتر حاجة بتفرق بين كلام طالب وكلام ناطق." },
+  { "task": "اكتب ٤ جمل عن نفسك: هوية، مكان، حالة النهارده، وحاجة ثابتة فيك.", "hint": "soy / estoy / estoy / soy.", "code": "Soy estudiante de contabilidad. Estoy en Asiut. Hoy estoy un poco cansado. Soy una persona tranquila.", "why": "التمرين ده بيخلي الفرق تلقائي عندك." }
+ ]
+},
+{
+ "id": "es20",
+ "level": "A2",
+ "skill": "core",
+ "nav": "الأمر: el imperativo",
+ "title": "👉 الأمر: habla, come, ven",
+ "subtitle": "أوامر وطلبات ونصايح في الشغل والبيت",
+ "blocks": [
+  { "type": "p", "text": "عايز تقول (اتكلم)، (كل)، (تعالى)، (متمشيش)؟ ده الـ imperativo. في الشغل هتستخدمه في التعليمات والإيميلات القصيرة، ومع الصحاب في الطلبات. وليه شكلين: واحد للصحاب (tú) وواحد للرسمي (usted)." },
+  { "type": "h", "text": "الأمر في tú (الصحاب)" },
+  { "type": "table", "head": ["الفعل", "الأمر", "المعنى"], "rows": [
+   ["hablar", "¡Habla!", "اتكلم"],
+   ["comer", "¡Come!", "كل"],
+   ["vivir", "¡Vive!", "عيش"],
+   ["hacer", "¡Haz!", "اعمل"],
+   ["ir", "¡Ve!", "روح"],
+   ["venir", "¡Ven!", "تعالى"],
+   ["tener", "¡Ten!", "خد"],
+   ["poner", "¡Pon!", "حط"],
+   ["salir", "¡Sal!", "اخرج"],
+   ["decir", "¡Di!", "قول"]
+  ]},
+  { "type": "note", "text": "قاعدة الـ tú: أفعال -ar بتاخد -a (habla)، وأفعال -er/-ir بتاخد -e (come, vive). والشواذ اللي فوق (haz, ve, ven, ten, pon, sal, di, sé) لازم تحفظها لأنها كتير في الكلام." },
+  { "type": "h", "text": "الأمر في usted (الرسمي)" },
+  { "type": "p", "text": "الرسمي أسهل: نفس صيغة الـ subjuntivo. أفعال -ar بتاخد -e (¡Hable!، ¡Llegue!)، وأفعال -er/-ir بتاخد -a (¡Coma!، ¡Escriba!). ودي نفس الصيغة اللي هتستخدمها مع `que` في الطلبات المهذبة." },
+  { "type": "h", "text": "النفي: دايماً subjuntivo" },
+  { "type": "table", "head": ["الإيجاب", "النفي"], "rows": [
+   ["¡Habla!", "¡No hables!"],
+   ["¡Come!", "¡No comas!"],
+   ["¡Ven!", "¡No vengas!"],
+   ["¡Haz!", "¡No hagas!"],
+   ["¡Hable usted!", "¡No hable usted!"]
+  ]},
+  { "type": "note", "text": "خد بالك: النفي مش (no habla) — النفي بياخد صيغة تانية خالص: `no hables`. دي أشهر غلطة للمبتدئين في الإسباني." },
+  { "type": "h", "text": "الضمائر مع الأمر" },
+  { "type": "ex", "items": [
+   ["¡Dímelo!", "قوليه ليّ! (الأمر + ضميرين ملزوقين في الآخر)"],
+   ["¡Hazlo ahora!", "اعمله دلوقتي!"],
+   ["¡No me lo digas!", "متقوليهوش ليّ! (في النفي الضمير بييجي قبل)"],
+   ["¡Espérame!", "استناني!"]
+  ]},
+  { "type": "ex", "items": [
+   ["Habla más despacio, por favor.", "اتكلم أبطأ من فضلك."],
+   ["Come algo antes de salir.", "كل حاجة قبل ما تخرج."],
+   ["Pase usted, por favor.", "اتفضل ادخل حضرتك."],
+   ["No llegues tarde a la reunión.", "متتأخرش على الاجتماع."],
+   ["Envíe el informe antes del viernes.", "ابعت التقرير قبل الجمعة. (رسمي)"]
+  ]}
+ ],
+ "quiz": [
+  { "q": "إيه أمر (hablar) مع tú؟", "options": [{ "text": "¡Habla!" }, { "text": "¡Hable!" }, { "text": "¡Hablas!" }, { "text": "¡Hablando!" }], "answer": 0, "explain": "-ar ← -a: ¡Habla!" },
+  { "q": "إيه أمر (comer) مع tú؟", "options": [{ "text": "¡Come!" }, { "text": "¡Coma!" }, { "text": "¡Comes!" }, { "text": "¡Comido!" }], "answer": 0, "explain": "-er ← -e: ¡Come!" },
+  { "q": "إيه النفي الصح لـ (¡Habla!)؟", "options": [{ "text": "¡No habla!" }, { "text": "¡No hables!" }, { "text": "¡No hablar!" }, { "text": "¡No hablas!" }], "answer": 1, "explain": "النفي بياخد صيغة subjuntivo: no hables." },
+  { "q": "إيه أمر (ir) مع tú؟", "options": [{ "text": "¡I!" }, { "text": "¡Ve!" }, { "text": "¡Vas!" }, { "text": "¡Vaya!" }], "answer": 1, "explain": "ir ← ¡Ve! (شاذ)." },
+  { "q": "إزاي تقول (استناني)؟", "options": [{ "text": "¡Espera me!" }, { "text": "¡Espérame!" }, { "text": "¡Me espera!" }, { "text": "¡Esperarme!" }], "answer": 1, "explain": "الضمير بيلزق في آخر الأمر الإيجابي: Espérame." },
+  { "q": "إيه أمر (enviar) الرسمي؟", "options": [{ "text": "¡Envía!" }, { "text": "¡Envíe!" }, { "text": "¡Envías!" }, { "text": "¡Enviar!" }], "answer": 1, "explain": "الرسمي (usted) بياخد صيغة subjuntivo: ¡Envíe!" }
+ ],
+ "exercises": [
+  { "task": "حوّل للأمر: (1) Hablar más despacio. (2) No llegar tarde. (3) Hacer el informe. (4) Venir a las ocho.", "hint": "الإيجاب والنفي ليهم شكلين مختلفين.", "code": "¡Habla más despacio! · ¡No llegues tarde! · ¡Haz el informe! · ¡Ven a las ocho!", "why": "الأمر من أكتر الحاجات اللي هتستخدمها في الشغل اليومي." },
+  { "task": "اكتب ٤ تعليمات رسمية (usted) لزميل جديد في المكتب.", "hint": "Firme / Envíe / No llegue / Pase.", "code": "Firme el documento aquí. Envíe el correo antes de las cinco. No llegue tarde a la reunión. Pase a mi oficina, por favor.", "why": "التعليمات الرسمية في الإيميلات بتستخدم usted imperative." }
+ ]
+},
+{
+ "id": "es21",
+ "level": "A2",
+ "skill": "core",
+ "nav": "por و para",
+ "title": "🔀 por و para: الفرق اللي بيلخبط الكل",
+ "subtitle": "السبب ولا الهدف",
+ "blocks": [
+  { "type": "p", "text": "الاتنين بيتترجموا (لـ) أو (من أجل)، لكن الفرق بينهم كبير: `para` للهدف والغاية والمستقبل، و`por` للسبب والوسيلة والمدة والتبادل. لو مسكت الفكرتين دول، ٩٠٪ من الاستخدام هيبان منطقي." },
+  { "type": "h", "text": "para: الهدف والغاية" },
+  { "type": "list", "items": [
+   "الهدف: `Estudio para aprender.` (بذاكر عشان أتعلم)",
+   "المستلم: `Este regalo es para ti.` (الهدية دي ليك)",
+   "الوجهة: `Salgo para El Cairo.` (مسافر للقاهرة)",
+   "الموعد النهائي: `Es para el lunes.` (لحد الاتنين)",
+   "الرأي: `Para mí, es mejor esperar.` (بالنسبة ليّ)"
+  ]},
+  { "type": "h", "text": "por: السبب والوسيلة" },
+  { "type": "list", "items": [
+   "السبب: `Gracias por tu ayuda.` (شكرًا على مساعدتك)",
+   "المدة: `Trabajo por ocho horas.` (بشتغل ٨ ساعات)",
+   "التبادل والسعر: `Lo compré por veinte euros.` (اشتريته بـ ٢٠ يورو)",
+   "الوسيلة: `por correo / por teléfono` (بالإيميل / بالتليفون)",
+   "المكان التقريبي: `Está por aquí.` (قريب من هنا)"
+  ]},
+  { "type": "ex", "items": [
+   ["Estudio español para trabajar en España.", "بتعلم إسباني عشان أشتغل في إسبانيا. (هدف)"],
+   ["Gracias por tu ayuda.", "شكرًا على مساعدتك. (سبب)"],
+   ["Este informe es para el jefe.", "التقرير ده للمدير. (مستلم)"],
+   ["Lo envié por correo.", "بعتته بالإيميل. (وسيلة)"],
+   ["Trabajé por diez horas.", "اشتغلت ١٠ ساعات. (مدة)"],
+   ["Para mí, el plan es bueno.", "بالنسبة ليّ، الخطة كويسة. (رأي)"],
+   ["¿Por qué estudias español? — Para trabajar mejor.", "بتدرس إسباني ليه؟ — عشان أشتغل أحسن. (por qué سبب / para هدف)"]
+  ]},
+  { "type": "note", "text": "اختبار سريع: لو ينفع تحط (عشان/من أجل) في مكانها ← `para`. لو ينفع (بسبب/بواسطة/لمدة) ← `por`. و`por qué` (ليه) سؤال، و`porque` (عشان) جواب، و`para` (عشان/من أجل) هدف. التلاتة شكلهم متقارب ومعناهم مختلف." }
+ ],
+ "quiz": [
+  { "q": "أكمل: Estudio ___ aprender.", "options": [{ "text": "por" }, { "text": "para" }, { "text": "porque" }, { "text": "de" }], "answer": 1, "explain": "هدف ← para: estudio para aprender." },
+  { "q": "أكمل: Gracias ___ tu ayuda.", "options": [{ "text": "para" }, { "text": "por" }, { "text": "de" }, { "text": "en" }], "answer": 1, "explain": "السبب ← por: gracias por tu ayuda." },
+  { "q": "أكمل: Este regalo es ___ ti.", "options": [{ "text": "por" }, { "text": "para" }, { "text": "a" }, { "text": "con" }], "answer": 1, "explain": "المستلم ← para: para ti." },
+  { "q": "أكمل: Lo envié ___ correo.", "options": [{ "text": "para" }, { "text": "por" }, { "text": "en" }, { "text": "de" }], "answer": 1, "explain": "الوسيلة ← por: por correo." },
+  { "q": "إيه معنى (Trabajo por ocho horas)؟", "options": [{ "text": "بشتغل عشان ٨ ساعات" }, { "text": "بشتغل ٨ ساعات (مدة)" }, { "text": "هشتغل بعد ٨ ساعات" }, { "text": "بشتغل في ٨" }], "answer": 1, "explain": "por + مدة = لمدة." },
+  { "q": "(بالنسبة ليّ) بالأسباني؟", "options": [{ "text": "Por mí" }, { "text": "Para mí" }, { "text": "A mí" }, { "text": "En mí" }], "answer": 1, "explain": "Para mí = بالنسبة ليّ (رأي)." }
+ ],
+ "exercises": [
+  { "task": "اختار por ولا para: (1) Gracias ___ el regalo. (2) Estudio ___ aprobar. (3) El tren sale ___ Asiut. (4) Lo hice ___ ti.", "hint": "سبب ← por، هدف/مستلم ← para.", "code": "por · para · para · para", "why": "الاختيار ده بيظهر في كل محادثة تقريبًا، والتمرين بيثبته." },
+  { "task": "اكتب ٤ جمل عن شغلك: هدف، سبب، وسيلة، ومدة.", "hint": "para + مصدر / por + سبب / por + وسيلة / por + مدة.", "code": "Trabajo para ganar experiencia. Gracias por la oportunidad. Envío los informes por correo. Trabajo por ocho horas al día.", "why": "لو مسكت الأربع استخدامات دول، الباقي هييجي بالتجربة." }
+ ]
 }
 );
